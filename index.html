@@ -6,54 +6,103 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="Mon Plan" />
-  <meta name="theme-color" content="#f5f5f7" />
-  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='40' fill='%23059669'/%3E%3Ctext x='90' y='112' font-size='78' text-anchor='middle' fill='white'%3E%F0%9F%A5%97%3C/text%3E%3C/svg%3E" />
-  <title>Mon Plan — Nutrition & Sport</title>
+  <meta name="theme-color" content="#FDF4F6" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='42' fill='%23FDF4F6'/%3E%3Ccircle cx='90' cy='90' r='64' fill='%23D47A90'/%3E%3Ctext x='90' y='110' font-size='64' text-anchor='middle' fill='white'%3E%F0%9F%8C%B8%3C/text%3E%3C/svg%3E" />
+  <title>Mon Plan — Clean Routine</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
       --safe-top: env(safe-area-inset-top, 0px);
       --safe-bottom: env(safe-area-inset-bottom, 0px);
     }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Inter', sans-serif;
-      background-color: #f5f5f7;
-      color: #111827;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #FDF4F6;
+      color: #3A232B;
       -webkit-tap-highlight-color: transparent;
+    }
+    .font-serif-clean {
+      font-family: 'DM Serif Display', Georgia, serif;
+      letter-spacing: -0.01em;
     }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-    .tap { transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease; }
+    .tap { transition: transform 0.14s ease, background-color 0.16s ease, border-color 0.16s ease; }
     .tap:active { transform: scale(0.97); }
     .glass-bar {
-      background: rgba(255, 255, 255, 0.9);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
+      background: rgba(253, 244, 246, 0.9);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
     }
     .pb-safe { padding-bottom: calc(5.4rem + var(--safe-bottom)); }
     .nav-safe { padding-bottom: calc(0.45rem + var(--safe-bottom)); }
+    /* Clean Girl Pink Palette */
+    .bg-emerald-600 { background-color: #C86D82 !important; }
+    .hover\:bg-emerald-700:hover { background-color: #B45A6F !important; }
+    .bg-emerald-500 { background-color: #D98296 !important; }
+    .bg-emerald-100 { background-color: #F9DCE3 !important; }
+    .bg-emerald-50 { background-color: #FDF0F3 !important; }
+    .bg-emerald-50\/20 { background-color: rgba(253, 240, 243, 0.65) !important; }
+    .bg-emerald-50\/70 { background-color: rgba(253, 240, 243, 0.9) !important; }
+    .text-emerald-600, .text-emerald-700, .text-emerald-800 { color: #B4566D !important; }
+    .text-emerald-400 { color: #F2A8B9 !important; }
+    .border-emerald-600 { border-color: #C86D82 !important; }
+    .border-emerald-400, .border-emerald-300 { border-color: #E8AEBC !important; }
+    .ring-emerald-400 { --tw-ring-color: #E8AEBC !important; }
+    .bg-gray-900 { background-color: #462631 !important; }
+    .text-gray-900 { color: #3A232B !important; }
+    .text-gray-800 { color: #4E313B !important; }
+    .text-gray-700 { color: #664550 !important; }
+    .text-gray-600 { color: #7F5C68 !important; }
+    .text-gray-500 { color: #997682 !important; }
+    .text-gray-400 { color: #B595A0 !important; }
+    .bg-gray-100 { background-color: #F9E9ED !important; }
+    .hover\:bg-gray-200:hover { background-color: #F4DAE1 !important; }
+    .bg-gray-200\/70 { background-color: #F6E2E8 !important; }
+    .bg-gray-50 { background-color: #FEF7F9 !important; }
+    .border-gray-200, .border-gray-200\/80, .border-gray-200\/70 { border-color: #F2D8DF !important; }
+    .border-gray-100 { border-color: #F9E8EC !important; }
+    .border-black\/5 { border-color: #F3DCE2 !important; }
+    .border-black\/8 { border-color: #EED2DA !important; }
+    .bg-amber-50 { background-color: #FDECEF !important; }
+    .border-amber-200\/80 { border-color: #F5C9D3 !important; }
+    .text-amber-800, .text-amber-950 { color: #9E475D !important; }
+    .bg-amber-100 { background-color: #FCE0E7 !important; }
+    .bg-amber-500 { background-color: #D97990 !important; }
+    .hover\:bg-amber-600:hover { background-color: #C3647B !important; }
+    .bg-sky-500 { background-color: #D47A90 !important; }
+    .border-sky-500 { border-color: #D47A90 !important; }
+    .bg-sky-50, .bg-sky-100 { background-color: #FCE8EE !important; }
+    .text-sky-700, .text-sky-800 { color: #A64D64 !important; }
+    .accent-emerald-600 { accent-color: #C86D82 !important; }
   </style>
 </head>
 <body class="min-h-screen antialiased selection:bg-emerald-100 selection:text-emerald-900">
 
   <!-- App Shell -->
-  <div class="max-w-lg mx-auto min-h-screen flex flex-col relative bg-[#f5f5f7]">
+  <div class="max-w-lg mx-auto min-h-screen flex flex-col relative bg-[#FDF4F6]">
 
     <!-- Top Header -->
     <header class="sticky top-0 z-20 glass-bar border-b border-black/5 px-4 pt-3 pb-3">
       <div class="flex items-center justify-between gap-3">
         <div>
           <p id="header-subtitle" class="text-[11px] font-semibold uppercase tracking-wider text-emerald-600">Recomposition · Zéro lait liquide</p>
-          <h1 id="header-title" class="text-xl font-bold tracking-tight text-gray-900">Planning</h1>
+          <h1 id="header-title" class="font-serif-clean text-2xl font-normal tracking-tight text-gray-900">Planning</h1>
         </div>
-        <button id="btn-resto-badge" type="button" class="tap flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-semibold cursor-pointer">
-          <span>🍕</span>
-          <span id="resto-badge-text">Resto : 1×/2 sem</span>
-        </button>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button id="btn-open-game" type="button" class="tap flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-emerald-100 border border-emerald-300 text-emerald-800 text-xs font-bold cursor-pointer" aria-label="Jouer à Flappy Bouche">
+            <span>👄</span>
+            <span>Jeu</span>
+          </button>
+          <button id="btn-resto-badge" type="button" class="tap flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-semibold cursor-pointer">
+            <span>🍕</span>
+            <span id="resto-badge-text">Resto</span>
+          </button>
+        </div>
       </div>
     </header>
 
@@ -89,7 +138,7 @@
       <div class="flex items-center justify-between px-5 pt-4 pb-3 border-b border-gray-100 shrink-0">
         <div class="min-w-0 pr-2">
           <p id="modal-kicker" class="text-[11px] font-semibold uppercase tracking-wider text-emerald-600"></p>
-          <h2 id="modal-title" class="text-lg font-bold text-gray-900 truncate"></h2>
+          <h2 id="modal-title" class="font-serif-clean text-xl font-normal text-gray-900 truncate"></h2>
         </div>
         <button id="modal-close" type="button" class="tap w-9 h-9 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center text-gray-600 shrink-0 cursor-pointer" aria-label="Fermer">
           <i data-lucide="x" class="w-5 h-5"></i>
@@ -108,7 +157,7 @@
   </div>
 
   <script>
-    const STORAGE_KEY = 'mon_plan_iphone_v2';
+    const STORAGE_KEY = 'mon_plan_iphone_v3';
 
     // ==================== DATE HELPERS (YYYY-MM-DD local) ====================
     function toIsoDate(d) {
@@ -131,10 +180,18 @@
 
     function getMondayIso(iso) {
       const d = parseIsoDate(iso);
-      const day = d.getDay(); // 0=dim, 1=lun...
+      const day = d.getDay();
       const diff = day === 0 ? -6 : 1 - day;
       d.setDate(d.getDate() + diff);
       return toIsoDate(d);
+    }
+
+    // Semaine A (paire) ou Semaine B (impaire) basée sur le lundi de la semaine
+    function getWeekParity(iso) {
+      const mon = parseIsoDate(getMondayIso(iso));
+      const epochMon = new Date(2026, 0, 5); // Lundi 5 janvier 2026
+      const diffWeeks = Math.floor((mon - epochMon) / (7 * 86400000));
+      return Math.abs(diffWeeks) % 2 === 0 ? 'A' : 'B';
     }
 
     const DAY_SHORT = ['Dim', 'Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam'];
@@ -151,8 +208,10 @@
       return `${DAY_SHORT[d.getDay()]} ${d.getDate()}/${String(d.getMonth() + 1).padStart(2, '0')}`;
     }
 
-    // ==================== DATA: RECETTES (100% personnalisées, 0 lait liquide, 0 interdits) ====================
+    // ==================== DATA: 30 RECETTES (6 PETITS-DÉJ + 24 PLATS PRINCIPAUX) ====================
+    // 100 % sans lait liquide, sans poisson frais (thon en boîte OK), sans crevettes, sans whey, sans aubergines, sans champignons, sans noix entières
     const RECIPES = {
+      // --- 6 PETITS-DÉJEUNERS ---
       'pdj-sale': {
         id: 'pdj-sale',
         title: 'Œufs brouillés, pain complet & fruit',
@@ -160,7 +219,7 @@
         category: 'pdj',
         time: 5,
         prot: 22,
-        tags: ['Petit-déj', 'Express'],
+        tags: ['Petit-déj', 'Express', 'Végé / Œufs'],
         equipment: 'Poêle',
         tupperware: false,
         ingredients: [
@@ -182,7 +241,7 @@
         category: 'pdj',
         time: 3,
         prot: 14,
-        tags: ['Petit-déj', 'Express', 'Micro-ondes'],
+        tags: ['Petit-déj', 'Express', 'Micro-ondes', 'Végé / Œufs'],
         equipment: 'Micro-ondes',
         tupperware: false,
         ingredients: [
@@ -220,6 +279,76 @@
           'Dore 1 min de chaque côté dans la même poêle chaude.'
         ]
       },
+      'pdj-pancakes': {
+        id: 'pdj-pancakes',
+        title: 'Pancakes express banane, avoine & œufs',
+        emoji: '🥞',
+        category: 'pdj',
+        time: 8,
+        prot: 19,
+        tags: ['Petit-déj', 'Express', 'Végé / Œufs', 'Budget mini'],
+        equipment: 'Blender + Poêle',
+        tupperware: false,
+        ingredients: [
+          { qty: 2, unit: '', name: 'œufs' },
+          { qty: 1, unit: '', name: 'banane bien mûre' },
+          { qty: 45, unit: 'g', name: 'flocons d\'avoine' },
+          { qty: 1, unit: 'carré', name: 'chocolat noir 70 % (ou 1 c.à.c beurre de cacahuète)' }
+        ],
+        steps: [
+          'Mixe la banane, les œufs et les flocons d\'avoine 20 sec au blender (ou écrase bien à la fourchette).',
+          'Fais cuire 3 à 4 petits pancakes dans une poêle chaude légèrement huilée (1 min 30 par face).',
+          'Sers chaud avec le chocolat noir fondu ou un filet de beurre de cacahuète.'
+        ]
+      },
+      'pdj-toast-feta': {
+        id: 'pdj-toast-feta',
+        title: 'Tartines pain complet, œufs, tomate & feta',
+        emoji: '🥪',
+        category: 'pdj',
+        time: 6,
+        prot: 23,
+        tags: ['Petit-déj', 'Express', 'Végé / Œufs'],
+        equipment: 'Poêle',
+        tupperware: false,
+        ingredients: [
+          { qty: 2, unit: 'tranches', name: 'pain complet (~70 g)' },
+          { qty: 2, unit: '', name: 'œufs au plat' },
+          { qty: 1, unit: '', name: 'tomate en rondelles' },
+          { qty: 25, unit: 'g', name: 'feta émiettée' },
+          { qty: 1, unit: 'c.à.c', name: 'huile d\'olive + herbes' }
+        ],
+        steps: [
+          'Grille les tranches de pain complet et cuis les 2 œufs au plat à la poêle (3 min).',
+          'Dispose les rondelles de tomate, les œufs et la feta émiettée sur le pain.',
+          'Ajoute un filet d\'huile d\'olive, poivre et herbes de Provence.'
+        ]
+      },
+      'pdj-bol-compote': {
+        id: 'pdj-bol-compote',
+        title: 'Bol frais compote, avoine & beurre de cacahuète',
+        emoji: '🍎',
+        category: 'pdj',
+        time: 3,
+        prot: 18,
+        tags: ['Petit-déj', 'Express', 'Sans cuisson', 'Végé / Œufs'],
+        equipment: 'Aucune',
+        tupperware: false,
+        ingredients: [
+          { qty: 2, unit: 'pots', name: 'compotes sans sucre ajouté (200 g)' },
+          { qty: 45, unit: 'g', name: 'flocons d\'avoine' },
+          { qty: 15, unit: 'g', name: 'beurre de cacahuète (1 c.à.s)' },
+          { qty: 1, unit: '', name: 'œuf dur à côté (ou fruits rouges)' },
+          { qty: 1, unit: 'carré', name: 'chocolat noir 70 % concassé' }
+        ],
+        steps: [
+          'Verse les 2 compotes dans un bol et mélange avec les flocons d\'avoine.',
+          'Ajoute le beurre de cacahuète et les éclats de chocolat noir dessus.',
+          'Mange avec ton œuf dur (ou quelques fruits rouges) pour tenir toute la matinée.'
+        ]
+      },
+
+      // --- 24 PLATS PRINCIPAUX ---
       'poulet-airfryer': {
         id: 'poulet-airfryer',
         title: 'Poulet croustillant & frites Air Fryer',
@@ -324,7 +453,7 @@
         category: 'main',
         time: 10,
         prot: 26,
-        tags: ['Express', 'Anti-flemme'],
+        tags: ['Express', 'Anti-flemme', 'Végé / Œufs', 'Budget mini'],
         equipment: 'Casserole + Poêle',
         tupperware: false,
         ingredients: [
@@ -347,7 +476,7 @@
         category: 'main',
         time: 10,
         prot: 28,
-        tags: ['Express', 'Budget mini'],
+        tags: ['Express', 'Budget mini', 'Végé / Œufs'],
         equipment: 'Poêle',
         tupperware: false,
         ingredients: [
@@ -445,7 +574,7 @@
           { qty: 120, unit: 'g', name: 'steak haché (5 % ou 10 %)' },
           { qty: 180, unit: 'g', name: 'pommes de terre en frites' },
           { qty: 100, unit: 'g', name: 'salade croquante + tomate + oignon' },
-          { qty: 20, unit: 'g', name: 'fromage râpé ou cheddar/mozza' },
+          { qty: 20, unit: 'g', name: 'fromage râpé ou mozza' },
           { qty: 1, unit: 'c.à.s', name: 'sauce burger (ketchup + moutarde + pointe mayo)' }
         ],
         steps: [
@@ -485,7 +614,7 @@
         category: 'main',
         time: 10,
         prot: 29,
-        tags: ['Express', 'Budget mini', 'Micro-ondes', 'Tupperware ×2'],
+        tags: ['Express', 'Budget mini', 'Micro-ondes', 'Tupperware ×2', 'Végé / Œufs'],
         equipment: 'Poêle',
         tupperware: true,
         ingredients: [
@@ -500,18 +629,308 @@
           'Ajoute les lentilles rincées, la crème légère et la moutarde, chauffe 3 min.',
           'Fais cuire les 2 œufs au plat et pose-les dessus.'
         ]
+      },
+
+      // --- 12 NOUVEAUX PLATS PRINCIPAUX ---
+      'poulet-teriyaki': {
+        id: 'poulet-teriyaki',
+        title: 'Poulet teriyaki-soja, riz & brocolis',
+        emoji: '🥢',
+        category: 'main',
+        time: 15,
+        prot: 40,
+        tags: ['Micro-ondes', 'Tupperware ×2'],
+        equipment: 'Casserole + Poêle',
+        tupperware: true,
+        ingredients: [
+          { qty: 150, unit: 'g', name: 'filet de poulet en lanières' },
+          { qty: 65, unit: 'g', name: 'riz cru' },
+          { qty: 150, unit: 'g', name: 'brocolis & carottes surgelés' },
+          { qty: 1.5, unit: 'c.à.s', name: 'sauce soja ou teriyaki' },
+          { qty: 1, unit: 'c.à.c', name: 'huile d\'olive + ail en poudre' }
+        ],
+        steps: [
+          'Cuis le riz et les légumes surgelés dans la même casserole d\'eau bouillante (10 min), puis égoutte.',
+          'Saisis le poulet 6 min à feu vif à la poêle avec l\'huile et l\'ail.',
+          'Verse la sauce soja/teriyaki dans la poêle 1 min pour caraméliser légèrement et sers sur le riz.'
+        ]
+      },
+      'quesadilla-poulet': {
+        id: 'quesadilla-poulet',
+        title: 'Quesadilla croustillante poulet, maïs & mozza',
+        emoji: '🫓',
+        category: 'main',
+        time: 8,
+        prot: 36,
+        tags: ['Express', 'Air Fryer', 'Anti-flemme'],
+        equipment: 'Poêle ou Air Fryer',
+        tupperware: false,
+        ingredients: [
+          { qty: 2, unit: '', name: 'wraps / tortillas' },
+          { qty: 120, unit: 'g', name: 'poulet cuit ou blancs de dinde en dés' },
+          { qty: 50, unit: 'g', name: 'maïs en boîte' },
+          { qty: 35, unit: 'g', name: 'mozzarella ou fromage râpé' },
+          { qty: 2, unit: 'c.à.s', name: 'sauce tomate + sriracha + salade à côté' }
+        ],
+        steps: [
+          'Étale la sauce tomate sur un wrap, garnis avec poulet, maïs, fromage et sriracha, puis referme avec le 2e wrap (ou plie en deux).',
+          'Fais griller 2 min de chaque côté à la poêle à sec (ou 4 min à 185 °C à l\'Air Fryer).',
+          'Coupe en triangles et mange avec de la salade verte.'
+        ]
+      },
+      'couscous-dinde': {
+        id: 'couscous-dinde',
+        title: 'Semoule express dinde, poivrons & pois chiches',
+        emoji: '🍲',
+        category: 'main',
+        time: 12,
+        prot: 38,
+        tags: ['Micro-ondes', 'Tupperware ×2', 'Budget mini'],
+        equipment: 'Poêle + Bouilloire',
+        tupperware: true,
+        ingredients: [
+          { qty: 140, unit: 'g', name: 'escalope de dinde en dés' },
+          { qty: 65, unit: 'g', name: 'semoule / couscous' },
+          { qty: 100, unit: 'g', name: 'pois chiches en boîte rincés' },
+          { qty: 120, unit: 'g', name: 'poivrons surgelés' },
+          { qty: 1, unit: 'c.à.c', name: 'huile d\'olive + paprika, curry ou cumin' }
+        ],
+        steps: [
+          'Couvre la semoule d\'eau bouillante salée (même volume) avec un filet d\'huile d\'olive, couvre 5 min puis égrène.',
+          'Fais revenir la dinde et les poivrons 7 min à la poêle avec les épices.',
+          'Ajoute les pois chiches 2 min pour les réchauffer et sers sur la semoule.'
+        ]
+      },
+      'pates-bolo': {
+        id: 'pates-bolo',
+        title: 'Pâtes bolognaise express bœuf & carottes',
+        emoji: '🍝',
+        category: 'main',
+        time: 15,
+        prot: 37,
+        tags: ['Micro-ondes', 'Tupperware ×2', 'Budget mini'],
+        equipment: 'Casserole + Poêle',
+        tupperware: true,
+        ingredients: [
+          { qty: 80, unit: 'g', name: 'pâtes crues' },
+          { qty: 120, unit: 'g', name: 'steak haché (5 % ou 10 %)' },
+          { qty: 150, unit: 'g', name: 'sauce tomate nature' },
+          { qty: 100, unit: 'g', name: 'carottes en petits dés (ou surgelées)' },
+          { qty: 15, unit: 'g', name: 'fromage râpé + oignon, ail, herbes' }
+        ],
+        steps: [
+          'Fais cuire les pâtes dans l\'eau bouillante salée (8–10 min).',
+          'Fais revenir les carottes et l\'oignon 4 min à la poêle, puis émiette le steak haché 4 min.',
+          'Verse la sauce tomate et les herbes, laisse mijoter 4 min et sers sur les pâtes avec le fromage râpé.'
+        ]
+      },
+      'patate-douce-thon': {
+        id: 'patate-douce-thon',
+        title: 'Patate douce Air Fryer farcie thon, maïs & feta',
+        emoji: '🍠',
+        category: 'main',
+        time: 18,
+        prot: 34,
+        tags: ['Air Fryer', 'Budget mini'],
+        equipment: 'Air Fryer',
+        tupperware: false,
+        ingredients: [
+          { qty: 250, unit: 'g', name: 'patate douce (1 belle, coupée en 2)' },
+          { qty: 120, unit: 'g', name: 'thon au naturel égoutté (1 boîte)' },
+          { qty: 45, unit: 'g', name: 'maïs en boîte' },
+          { qty: 25, unit: 'g', name: 'feta émiettée' },
+          { qty: 1, unit: 'c.à.s', name: 'crème fraîche légère + moutarde + salade' }
+        ],
+        steps: [
+          'Coupe la patate douce en deux dans la longueur, quadrille la chair, mets un filet d\'huile et cuis 16–18 min à 195 °C à l\'Air Fryer.',
+          'Pendant ce temps, mélange le thon égoutté, le maïs, la crème légère, la moutarde et du poivre.',
+          'Écrase légèrement la chair chaude à la fourchette, garnis avec le mélange au thon et parsème de feta.'
+        ]
+      },
+      'riz-cantonais': {
+        id: 'riz-cantonais',
+        title: 'Riz sauté façon cantonais (jambon, œufs & pois)',
+        emoji: '🍚',
+        category: 'main',
+        time: 12,
+        prot: 31,
+        tags: ['Micro-ondes', 'Tupperware ×2', 'Budget mini'],
+        equipment: 'Casserole + Poêle',
+        tupperware: true,
+        ingredients: [
+          { qty: 70, unit: 'g', name: 'riz cru (ou 180 g riz déjà cuit)' },
+          { qty: 2, unit: '', name: 'œufs' },
+          { qty: 90, unit: 'g', name: 'jambon blanc ou dinde en dés (2 tranches)' },
+          { qty: 120, unit: 'g', name: 'petits pois & carottes surgelés' },
+          { qty: 1, unit: 'c.à.s', name: 'sauce soja + 1 c.à.c huile d\'olive' }
+        ],
+        steps: [
+          'Cuis le riz avec les petits pois/carottes dans l\'eau bouillante (10 min), puis égoutte bien.',
+          'Brouille les 2 œufs 1 min 30 dans une poêle chaude huilée.',
+          'Ajoute le riz, les légumes, les dés de jambon et la sauce soja, fais sauter 2 min à feu vif.'
+        ]
+      },
+      'pates-pesto-poulet': {
+        id: 'pates-pesto-poulet',
+        title: 'Pâtes au pesto, poulet grillé & tomates',
+        emoji: '🌿',
+        category: 'main',
+        time: 14,
+        prot: 39,
+        tags: ['Micro-ondes', 'Tupperware ×2'],
+        equipment: 'Casserole + Poêle',
+        tupperware: true,
+        ingredients: [
+          { qty: 80, unit: 'g', name: 'pâtes crues' },
+          { qty: 140, unit: 'g', name: 'poulet en dés' },
+          { qty: 120, unit: 'g', name: 'tomates en dés' },
+          { qty: 1, unit: 'c.à.s', name: 'pesto (15–20 g)' },
+          { qty: 25, unit: 'g', name: 'mozzarella + 1 poignée d\'épinards' }
+        ],
+        steps: [
+          'Fais cuire les pâtes (8–10 min) en gardant 2 c.à.s d\'eau de cuisson.',
+          'Fais dorer le poulet à la poêle 6–7 min avec sel et poivre.',
+          'Mélange hors du feu les pâtes, le pesto, l\'eau de cuisson, le poulet, les tomates, les épinards et la mozzarella.'
+        ]
+      },
+      'tofu-airfryer': {
+        id: 'tofu-airfryer',
+        title: 'Tofu croustillant Air Fryer, riz & légumes soja',
+        emoji: '🧊',
+        category: 'main',
+        time: 16,
+        prot: 28,
+        tags: ['Air Fryer', 'Micro-ondes', 'Tupperware ×2', 'Végé / Œufs'],
+        equipment: 'Air Fryer + Casserole',
+        tupperware: true,
+        ingredients: [
+          { qty: 150, unit: 'g', name: 'tofu nature pressé en cubes' },
+          { qty: 65, unit: 'g', name: 'riz cru' },
+          { qty: 150, unit: 'g', name: 'brocolis & carottes surgelés' },
+          { qty: 1.5, unit: 'c.à.s', name: 'sauce soja + sriracha + paprika' },
+          { qty: 1, unit: 'c.à.c', name: 'huile d\'olive + ail' }
+        ],
+        steps: [
+          'Enrobe les cubes de tofu avec huile, sauce soja, paprika et ail, puis cuis 14 min à 195 °C à l\'Air Fryer (secoue à mi-cuisson).',
+          'Pendant ce temps, cuis le riz et les légumes surgelés ensemble 10 min à l\'eau bouillante.',
+          'Assemble dans un bol avec un filet de sriracha.'
+        ]
+      },
+      'croque-airfryer': {
+        id: 'croque-airfryer',
+        title: 'Croque-monsieur Air Fryer & salade croquante',
+        emoji: '🥪',
+        category: 'main',
+        time: 8,
+        prot: 30,
+        tags: ['Express', 'Air Fryer', 'Anti-flemme'],
+        equipment: 'Air Fryer',
+        tupperware: false,
+        ingredients: [
+          { qty: 2, unit: 'grandes', name: 'tranches pain complet (ou 3 moyennes)' },
+          { qty: 110, unit: 'g', name: 'jambon blanc ou dinde (3 tranches)' },
+          { qty: 30, unit: 'g', name: 'fromage râpé ou mozzarella' },
+          { qty: 1, unit: 'c.à.s', name: 'crème fraîche légère + moutarde' },
+          { qty: 120, unit: 'g', name: 'salade verte, tomate & concombre à côté' }
+        ],
+        steps: [
+          'Tartine l\'intérieur du pain avec la crème légère et la moutarde.',
+          'Garnis de jambon/dinde et de fromage, referme et passe 6 min à 190 °C à l\'Air Fryer.',
+          'Sers bien doré avec ta grande salade croquante.'
+        ]
+      },
+      'quinoa-poulet-feta': {
+        id: 'quinoa-poulet-feta',
+        title: 'Bol quinoa, poulet, courgettes rôties & feta',
+        emoji: '🥗',
+        category: 'main',
+        time: 16,
+        prot: 38,
+        tags: ['Air Fryer', 'Micro-ondes', 'Tupperware ×2'],
+        equipment: 'Air Fryer + Casserole',
+        tupperware: true,
+        ingredients: [
+          { qty: 65, unit: 'g', name: 'quinoa rincé' },
+          { qty: 140, unit: 'g', name: 'poulet en cubes' },
+          { qty: 150, unit: 'g', name: 'courgettes en cubes' },
+          { qty: 25, unit: 'g', name: 'feta émiettée' },
+          { qty: 1, unit: '', name: 'tomate + 1 c.à.c huile d\'olive & herbes' }
+        ],
+        steps: [
+          'Fais cuire le quinoa 12 min dans 2 fois son volume d\'eau bouillante salée.',
+          'Mélange poulet et courgettes avec huile, sel et herbes, cuis 12 min à 190 °C à l\'Air Fryer.',
+          'Assemble quinoa, poulet-courgettes, dés de tomate et feta.'
+        ]
+      },
+      'poelee-choufleur-poulet': {
+        id: 'poelee-choufleur-poulet',
+        title: 'Poêlée crémeuse poulet, chou-fleur & PdT',
+        emoji: '🥦',
+        category: 'main',
+        time: 18,
+        prot: 39,
+        tags: ['Air Fryer', 'Micro-ondes', 'Tupperware ×2'],
+        equipment: 'Air Fryer + Poêle',
+        tupperware: true,
+        ingredients: [
+          { qty: 150, unit: 'g', name: 'poulet en dés' },
+          { qty: 180, unit: 'g', name: 'chou-fleur surgelé' },
+          { qty: 180, unit: 'g', name: 'pommes de terre en petits dés' },
+          { qty: 30, unit: 'g', name: 'crème fraîche légère (2 c.à.s)' },
+          { qty: 1, unit: 'c.à.c', name: 'moutarde ou curry + ail & huile d\'olive' }
+        ],
+        steps: [
+          'Cuis les dés de pommes de terre 15 min à 190 °C à l\'Air Fryer (avec 1 c.à.c d\'huile).',
+          'Fais cuire le chou-fleur 5 min au micro-ondes, puis fais dorer le poulet 6 min à la poêle.',
+          'Ajoute le chou-fleur, les pommes de terre, la crème légère et la moutarde/curry 2 min à la poêle.'
+        ]
+      },
+      'wrap-burger': {
+        id: 'wrap-burger',
+        title: 'Wrap façon Big Mac express (steak & sauce)',
+        emoji: '🍔',
+        category: 'main',
+        time: 10,
+        prot: 33,
+        tags: ['Express', 'Anti-flemme'],
+        equipment: 'Poêle',
+        tupperware: false,
+        ingredients: [
+          { qty: 1, unit: 'grand', name: 'wrap / tortilla (ou 2 moyens)' },
+          { qty: 120, unit: 'g', name: 'steak haché (5 % ou 10 %)' },
+          { qty: 20, unit: 'g', name: 'fromage râpé ou mozzarella' },
+          { qty: 100, unit: 'g', name: 'salade croquante + tomate + oignon' },
+          { qty: 1, unit: 'c.à.s', name: 'sauce burger (ketchup + moutarde + pointe mayo)' }
+        ],
+        steps: [
+          'Écrase finement le steak haché à la poêle chaude (2 min par face), pose le fromage dessus 30 sec.',
+          'Étale la sauce sur le wrap, ajoute salade, tomate, oignon et le steak coupé en lanières.',
+          'Roule bien serré et passe 1 min à sec dans la poêle chaude pour le souder.'
+        ]
       }
     };
 
-    // Modèle par jour de la semaine (0=Dim, 1=Lun, 2=Mar, 3=Mer, 4=Jeu, 5=Ven, 6=Sam)
-    const WEEKLY_TEMPLATE = {
-      1: { pdj: 'pdj-sale', midi: 'wraps-thon', soir: 'poulet-airfryer', soirDouble: false, work: false, badge: '30 min max le midi' },
-      2: { pdj: 'pdj-porridge', midi: 'yumyum-pimpe', soir: 'pates-courgettes', soirDouble: false, work: false, badge: '30 min max le midi' },
-      3: { pdj: 'pdj-sale', midi: 'omelette-courgettes', soir: 'bol-texmex', soirDouble: true, work: false, badge: 'Prépa ×2 ce soir → jeudi' },
-      4: { pdj: 'pdj-porridge', midi: 'bol-texmex', soir: 'poulet-airfryer', soirDouble: true, work: true, midiIsLeftover: true, badge: 'Taf · Micro-ondes' },
-      5: { pdj: 'pdj-sale', midi: 'poulet-airfryer', soir: 'pates-courgettes', soirDouble: true, work: true, midiIsLeftover: true, badge: 'Taf · Micro-ondes' },
-      6: { pdj: 'pdj-porridge', midi: 'pates-courgettes', soir: 'ratatouille-steak', soirDouble: false, work: true, midiIsLeftover: true, badge: 'Taf · Micro-ondes' },
-      0: { pdj: 'pdj-wrap', midi: 'bol-froid-pates', soir: 'yumyum-pimpe', soirDouble: false, work: false, badge: 'Journée flexible' }
+    // Rotation automatique sur 2 semaines (Semaine A / Semaine B)
+    // Contraintes strictes respectées : Lun/Mar midi <= 10 min | Mer/Jeu/Ven soir = ×2 tupperware pour Jeu/Ven/Sam midi
+    const WEEKLY_TEMPLATES = {
+      A: {
+        1: { pdj: 'pdj-sale', midi: 'wraps-thon', soir: 'poulet-airfryer', soirDouble: false, work: false, badge: '30 min max le midi' },
+        2: { pdj: 'pdj-porridge', midi: 'yumyum-pimpe', soir: 'pates-courgettes', soirDouble: false, work: false, badge: '30 min max le midi' },
+        3: { pdj: 'pdj-toast-feta', midi: 'omelette-courgettes', soir: 'bol-texmex', soirDouble: true, work: false, badge: 'Prépa ×2 ce soir → jeudi' },
+        4: { pdj: 'pdj-porridge', midi: 'bol-texmex', soir: 'poulet-airfryer', soirDouble: true, work: true, midiIsLeftover: true, badge: 'Taf · Micro-ondes' },
+        5: { pdj: 'pdj-sale', midi: 'poulet-airfryer', soir: 'pates-courgettes', soirDouble: true, work: true, midiIsLeftover: true, badge: 'Taf · Micro-ondes' },
+        6: { pdj: 'pdj-pancakes', midi: 'pates-courgettes', soir: 'ratatouille-steak', soirDouble: false, work: true, midiIsLeftover: true, badge: 'Taf · Micro-ondes' },
+        0: { pdj: 'pdj-wrap', midi: 'bol-froid-pates', soir: 'burger-bowl', soirDouble: false, work: false, badge: 'Journée flexible' }
+      },
+      B: {
+        1: { pdj: 'pdj-toast-feta', midi: 'quesadilla-poulet', soir: 'poulet-teriyaki', soirDouble: false, work: false, badge: '30 min max le midi' },
+        2: { pdj: 'pdj-bol-compote', midi: 'croque-airfryer', soir: 'pates-pesto-poulet', soirDouble: false, work: false, badge: '30 min max le midi' },
+        3: { pdj: 'pdj-sale', midi: 'wrap-pizza', soir: 'couscous-dinde', soirDouble: true, work: false, badge: 'Prépa ×2 ce soir → jeudi' },
+        4: { pdj: 'pdj-porridge', midi: 'couscous-dinde', soir: 'pates-bolo', soirDouble: true, work: true, midiIsLeftover: true, badge: 'Taf · Micro-ondes' },
+        5: { pdj: 'pdj-wrap', midi: 'pates-bolo', soir: 'quinoa-poulet-feta', soirDouble: true, work: true, midiIsLeftover: true, badge: 'Taf · Micro-ondes' },
+        6: { pdj: 'pdj-pancakes', midi: 'quinoa-poulet-feta', soir: 'patate-douce-thon', soirDouble: false, work: true, midiIsLeftover: true, badge: 'Taf · Micro-ondes' },
+        0: { pdj: 'pdj-sale', midi: 'wrap-burger', soir: 'riz-cantonais', soirDouble: false, work: false, badge: 'Journée flexible' }
+      }
     };
 
     const ESSENTIALS_LIST = [
@@ -558,20 +977,29 @@
       return {
         activeTab: 'planning',
         selectedDate: TODAY_ISO,
-        calendarMode: 'week', // 'week' | 'month'
-        viewMonth: TODAY_ISO.slice(0, 7), // 'YYYY-MM'
+        calendarMode: 'week',
+        viewMonth: TODAY_ISO.slice(0, 7),
         recipeFilter: 'Toutes',
-        dayOverrides: {}, // { 'YYYY-MM-DD': { pdj, midi, soir } }
-        habits: {}, // { 'YYYY-MM-DD': { water, noSnack, pdj, midi, soir } }
-        shopRangeDays: 3, // 2, 3, 5, 7
+        recipeSearch: '',
+        favorites: ['poulet-airfryer', 'pates-courgettes', 'wrap-pizza'],
+        dayOverrides: {},
+        habits: {},
+        shopViewMode: 'aisles',
+        shopRangeDays: 3,
         shopStartDate: TODAY_ISO,
-        shopChecked: {}, // { key: bool }
-        customGroceries: [], // [{ id, name, checked }]
+        shopChecked: {},
+        shopLinearChecked: {},
+        customGroceries: [],
+        checkins: {},
+        sportViewMode: 'session',
+        sportCalMonth: TODAY_ISO.slice(0, 7),
+        workoutHistory: [],
         sportPhase: 'salle',
         sportWeights: {},
         sportChecks: {},
         sessionsThisWeek: 0,
         totalSessions: 0,
+        flappyBest: 0,
         lastResto: ''
       };
     }
@@ -585,7 +1013,7 @@
 
     function loadState() {
       try {
-        const raw = localStorage.getItem(STORAGE_KEY);
+        const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('mon_plan_iphone_v2');
         if (raw) {
           const parsed = JSON.parse(raw);
           state = { ...getDefaultState(), ...parsed };
@@ -601,29 +1029,37 @@
 
     function getDayData(iso) {
       const d = parseIsoDate(iso);
-      const base = WEEKLY_TEMPLATE[d.getDay()];
+      const parity = getWeekParity(iso);
+      const base = WEEKLY_TEMPLATES[parity][d.getDay()];
       const over = state.dayOverrides[iso] || {};
       return {
         ...base,
         ...over,
         iso,
-        dow: d.getDay()
+        dow: d.getDay(),
+        parity
       };
     }
 
     function setDayMeal(iso, slot, recipeId) {
       if (!state.dayOverrides[iso]) state.dayOverrides[iso] = {};
       state.dayOverrides[iso][slot] = recipeId;
-      // If evening meal is a ×2 prep day, sync tomorrow's leftover midi automatically unless tomorrow was manually overridden
       const currentDay = getDayData(iso);
       if (slot === 'soir' && currentDay.soirDouble) {
         const tomorrowIso = addDays(iso, 1);
-        const tomorrowBase = WEEKLY_TEMPLATE[parseIsoDate(tomorrowIso).getDay()];
+        const tomorrowBase = WEEKLY_TEMPLATES[getWeekParity(tomorrowIso)][parseIsoDate(tomorrowIso).getDay()];
         if (tomorrowBase.midiIsLeftover) {
           if (!state.dayOverrides[tomorrowIso]) state.dayOverrides[tomorrowIso] = {};
           state.dayOverrides[tomorrowIso].midi = recipeId;
         }
       }
+      saveState();
+    }
+
+    function toggleFavorite(recipeId) {
+      const idx = state.favorites.indexOf(recipeId);
+      if (idx >= 0) state.favorites.splice(idx, 1);
+      else state.favorites.push(recipeId);
       saveState();
     }
 
@@ -675,7 +1111,27 @@
       if (onReady) onReady(body);
     }
 
+    let cookTimerInterval = null;
+    let flappyAnimId = null;
+    let flappyKeyHandler = null;
+
+    function stopModalActivities() {
+      if (cookTimerInterval) {
+        clearInterval(cookTimerInterval);
+        cookTimerInterval = null;
+      }
+      if (flappyAnimId) {
+        cancelAnimationFrame(flappyAnimId);
+        flappyAnimId = null;
+      }
+      if (flappyKeyHandler) {
+        window.removeEventListener('keydown', flappyKeyHandler);
+        flappyKeyHandler = null;
+      }
+    }
+
     function closeModal() {
+      stopModalActivities();
       const backdrop = document.getElementById('modal-backdrop');
       backdrop.classList.add('hidden');
       backdrop.classList.remove('flex');
@@ -686,13 +1142,78 @@
       return Number.isInteger(val) ? String(val) : String(Math.round(val * 10) / 10).replace('.', ',');
     }
 
-    // ==================== MODAL: RECIPE DETAIL ====================
+    function matchesSearch(recipe, query) {
+      if (!query) return true;
+      const q = query.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      const hay = [
+        recipe.title,
+        recipe.equipment,
+        ...recipe.tags,
+        ...recipe.ingredients.map(i => i.name)
+      ].join(' ').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      return hay.includes(q);
+    }
+
+    // ==================== MODAL: RECIPE DETAIL (AVEC MINUTEUR DE CUISSON) ====================
+    function extractCookPresets(recipe) {
+      const found = new Set();
+      const regex = /(\d+)\s*min/gi;
+      recipe.steps.forEach(step => {
+        let m;
+        while ((m = regex.exec(step)) !== null) {
+          const val = Number(m[1]);
+          if (val >= 1 && val <= 60) found.add(val);
+        }
+      });
+      if (recipe.time) found.add(recipe.time);
+      return Array.from(found).sort((a, b) => a - b).slice(0, 4);
+    }
+
     function openRecipeModal(recipeId, defaultDouble = false, contextSlot = null) {
       const r = RECIPES[recipeId];
       if (!r) return;
+      stopModalActivities();
       let mult = defaultDouble ? 2 : 1;
+      const presets = extractCookPresets(r);
+      let cookDuration = (presets[0] || r.time || 5) * 60;
+      let cookRemaining = cookDuration;
+      let cookRunning = false;
+
+      function updateCookDisplay() {
+        const disp = document.getElementById('cook-timer-display');
+        if (disp) disp.textContent = formatTime(Math.max(0, cookRemaining));
+        const btn = document.getElementById('btn-cook-toggle');
+        if (btn) btn.textContent = cookRunning ? 'Pause' : 'Lancer';
+      }
+
+      function startCookTimer() {
+        clearInterval(cookTimerInterval);
+        if (cookRemaining <= 0) cookRemaining = cookDuration;
+        cookRunning = true;
+        updateCookDisplay();
+        cookTimerInterval = setInterval(() => {
+          cookRemaining--;
+          updateCookDisplay();
+          if (cookRemaining <= 0) {
+            clearInterval(cookTimerInterval);
+            cookTimerInterval = null;
+            cookRunning = false;
+            updateCookDisplay();
+            playBeep();
+            showToast('Cuisson terminée ! 🍽️');
+          }
+        }, 1000);
+      }
+
+      function pauseCookTimer() {
+        clearInterval(cookTimerInterval);
+        cookTimerInterval = null;
+        cookRunning = false;
+        updateCookDisplay();
+      }
 
       function renderModalInner() {
+        const isFav = state.favorites.includes(r.id);
         const ingHtml = r.ingredients.map(ing => `
           <label class="flex items-start gap-3 py-2 border-b border-gray-100 last:border-0 cursor-pointer">
             <input type="checkbox" class="mt-0.5 w-4 h-4 rounded accent-emerald-600 shrink-0" />
@@ -704,16 +1225,21 @@
 
         const stepsHtml = r.steps.map((s, i) => `
           <li class="flex items-start gap-3">
-            <span class="w-6 h-6 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">${i + 1}</span>
+            <span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">${i + 1}</span>
             <p class="text-sm text-gray-700 leading-relaxed">${s}</p>
           </li>
         `).join('');
 
         const bodyHtml = `
-          <div class="flex flex-wrap items-center gap-2">
-            <span class="px-2.5 py-1 rounded-full bg-gray-100 text-gray-700 text-xs font-semibold">⏱ ${r.time} min</span>
-            <span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-semibold">💪 ~${r.prot} g prot / part</span>
-            <span class="px-2.5 py-1 rounded-full bg-sky-50 text-sky-700 text-xs font-semibold">🍳 ${r.equipment}</span>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="px-2.5 py-1 rounded-full bg-gray-100 text-gray-700 text-xs font-semibold">⏱ ${r.time} min</span>
+              <span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-semibold">💪 ~${r.prot} g prot</span>
+              <span class="px-2.5 py-1 rounded-full bg-sky-50 text-sky-700 text-xs font-semibold">🍳 ${r.equipment}</span>
+            </div>
+            <button type="button" id="btn-modal-fav" class="tap px-3 py-1 rounded-full border text-xs font-bold cursor-pointer ${isFav ? 'bg-amber-50 border-amber-300 text-amber-800' : 'bg-white border-gray-200 text-gray-500'}">
+              ${isFav ? '★ Favori' : '☆ Favori'}
+            </button>
           </div>
 
           ${r.category === 'main' ? `
@@ -727,6 +1253,27 @@
               <button type="button" data-mult="2" class="mult-btn px-3 py-1 rounded-lg text-xs font-bold cursor-pointer ${mult === 2 ? 'bg-amber-500 text-white' : 'text-gray-600'}">2× Tupp</button>
             </div>
           </div>` : ''}
+
+          <!-- Minuteur de cuisson intégré -->
+          <div class="rounded-2xl bg-gray-900 text-white p-3.5 space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <p class="text-[10px] font-bold uppercase tracking-wider text-emerald-400">Minuteur de cuisson</p>
+                <p id="cook-timer-display" class="text-2xl font-extrabold tabular-nums leading-tight">${formatTime(cookRemaining)}</p>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <button type="button" id="btn-cook-toggle" class="tap px-3.5 py-2 rounded-xl bg-emerald-500 text-white text-xs font-bold cursor-pointer">${cookRunning ? 'Pause' : 'Lancer'}</button>
+                <button type="button" id="btn-cook-reset" class="tap w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 flex items-center justify-center cursor-pointer" aria-label="Réinitialiser">
+                  <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              ${presets.map(min => `
+                <button type="button" data-cook-min="${min}" class="cook-preset-btn tap px-2.5 py-1 rounded-lg text-xs font-semibold cursor-pointer ${cookDuration === min * 60 ? 'bg-white text-gray-900' : 'bg-white/10 text-white/80'}">⏱ ${min} min</button>
+              `).join('')}
+            </div>
+          </div>
 
           <div>
             <h3 class="text-xs font-bold uppercase tracking-wider text-gray-400 mb-1.5">Ingrédients</h3>
@@ -743,42 +1290,481 @@
               <i data-lucide="refresh-cw" class="w-4 h-4"></i>
               <span>Pas envie ? Changer ce repas</span>
             </button>
-          ` : `
-            <button type="button" id="btn-assign-to-day" class="tap w-full py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold flex items-center justify-center gap-2 cursor-pointer">
-              <i data-lucide="calendar-plus" class="w-4 h-4"></i>
-              <span>Mettre le ${formatShortDate(state.selectedDate)}</span>
+          ` : (r.category === 'pdj' ? `
+            <button type="button" data-assign-slot="pdj" class="assign-slot-btn tap w-full py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold cursor-pointer">
+              Mettre au Petit-déj (${formatShortDate(state.selectedDate)})
             </button>
-          `}
+          ` : `
+            <div class="grid grid-cols-2 gap-2">
+              <button type="button" data-assign-slot="midi" class="assign-slot-btn tap py-3 rounded-2xl bg-gray-100 hover:bg-gray-200 text-gray-900 text-xs font-bold cursor-pointer">
+                + Midi (${formatShortDate(state.selectedDate)})
+              </button>
+              <button type="button" data-assign-slot="soir" class="assign-slot-btn tap py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold cursor-pointer">
+                + Soir (${formatShortDate(state.selectedDate)})
+              </button>
+            </div>
+          `)}
         `;
 
         openModal(`${r.emoji} Fiche recette`, r.title, bodyHtml, (body) => {
+          body.querySelector('#btn-modal-fav').addEventListener('click', () => {
+            toggleFavorite(r.id);
+            renderModalInner();
+            if (state.activeTab === 'recettes') render();
+          });
           body.querySelectorAll('.mult-btn').forEach(btn => {
             btn.addEventListener('click', () => {
               mult = Number(btn.dataset.mult);
               renderModalInner();
             });
           });
+          body.querySelector('#btn-cook-toggle').addEventListener('click', () => {
+            cookRunning ? pauseCookTimer() : startCookTimer();
+          });
+          body.querySelector('#btn-cook-reset').addEventListener('click', () => {
+            pauseCookTimer();
+            cookRemaining = cookDuration;
+            updateCookDisplay();
+          });
+          body.querySelectorAll('.cook-preset-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+              pauseCookTimer();
+              cookDuration = Number(btn.dataset.cookMin) * 60;
+              cookRemaining = cookDuration;
+              renderModalInner();
+            });
+          });
           const swapBtn = body.querySelector('#btn-swap-from-detail');
           if (swapBtn) {
-            swapBtn.addEventListener('click', () => openSwapModal(contextSlot.iso, contextSlot.slot));
-          }
-          const assignBtn = body.querySelector('#btn-assign-to-day');
-          if (assignBtn) {
-            assignBtn.addEventListener('click', () => {
-              const targetSlot = r.category === 'pdj' ? 'pdj' : 'soir';
-              setDayMeal(state.selectedDate, targetSlot, r.id);
-              closeModal();
-              showToast(`Placé le ${formatShortDate(state.selectedDate)} (${targetSlot === 'pdj' ? 'Petit-déj' : 'Soir'})`);
-              render();
+            swapBtn.addEventListener('click', () => {
+              pauseCookTimer();
+              openSwapModal(contextSlot.iso, contextSlot.slot);
             });
           }
+          body.querySelectorAll('.assign-slot-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+              const targetSlot = btn.dataset.assignSlot;
+              setDayMeal(state.selectedDate, targetSlot, r.id);
+              closeModal();
+              const lbl = targetSlot === 'pdj' ? 'Petit-déj' : (targetSlot === 'midi' ? 'Midi' : 'Soir');
+              showToast(`Placé le ${formatShortDate(state.selectedDate)} (${lbl})`);
+              render();
+            });
+          });
         });
       }
 
       renderModalInner();
     }
 
-    // ==================== MODAL: SWAP MEAL ====================
+    // ==================== MODAL: FLAPPY BOUCHE VS BURGERS ====================
+    function openFlappyGameModal() {
+      stopModalActivities();
+      const bodyHtml = `
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-2">
+            <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">Score : <span id="flappy-score">0</span></span>
+            <span class="px-3 py-1 rounded-full bg-gray-100 text-gray-700 text-xs font-bold">Record : <span id="flappy-best">${state.flappyBest || 0}</span></span>
+          </div>
+          <button type="button" id="btn-flappy-mute" class="tap px-2.5 py-1 rounded-full bg-gray-100 text-gray-700 text-xs font-semibold cursor-pointer">${timerMuted ? '🔇 Muet' : '🔊 Son'}</button>
+        </div>
+
+        <div id="flappy-wrap" class="relative w-full rounded-3xl overflow-hidden border border-emerald-300 bg-[#FDF0F3] select-none touch-none" style="height: 360px;">
+          <canvas id="flappy-canvas" class="block w-full h-full"></canvas>
+          <div id="flappy-overlay" class="absolute inset-0 flex flex-col items-center justify-center bg-[#3A232B]/45 backdrop-blur-[2px] text-white p-5 text-center space-y-3">
+            <div class="text-5xl">👄</div>
+            <h3 id="flappy-overlay-title" class="font-serif-clean text-2xl">Flappy Bouche</h3>
+            <p id="flappy-overlay-sub" class="text-xs text-white/90 max-w-[230px]">Tape l'écran (ou Espace) pour faire voler la bouche et éviter les piles de burgers !</p>
+            <button type="button" id="btn-flappy-start" class="tap px-6 py-2.5 rounded-full bg-emerald-500 text-white text-sm font-bold shadow-md cursor-pointer">Jouer</button>
+          </div>
+        </div>
+      `;
+
+      openModal('👄 Pause détente', 'Évite les burgers !', bodyHtml, (body) => {
+        const wrap = body.querySelector('#flappy-wrap');
+        const canvas = body.querySelector('#flappy-canvas');
+        const ctx = canvas.getContext('2d');
+        const overlay = body.querySelector('#flappy-overlay');
+        const ovTitle = body.querySelector('#flappy-overlay-title');
+        const ovSub = body.querySelector('#flappy-overlay-sub');
+        const startBtn = body.querySelector('#btn-flappy-start');
+        const scoreEl = body.querySelector('#flappy-score');
+        const bestEl = body.querySelector('#flappy-best');
+        const muteBtn = body.querySelector('#btn-flappy-mute');
+
+        let W = 320, H = 360;
+        let running = false;
+        let score = 0;
+        let mouth = { x: 85, y: 170, vy: 0, r: 17 };
+        let pipes = [];
+        let frame = 0;
+
+        function resizeCanvas() {
+          const rect = wrap.getBoundingClientRect();
+          W = Math.max(260, Math.floor(rect.width));
+          H = Math.max(300, Math.floor(rect.height));
+          canvas.width = W;
+          canvas.height = H;
+        }
+        resizeCanvas();
+
+        let flappyAudioCtx = null;
+        function getAudioCtx() {
+          if (!flappyAudioCtx) {
+            const AC = window.AudioContext || window.webkitAudioContext;
+            if (AC) flappyAudioCtx = new AC();
+          }
+          if (flappyAudioCtx && flappyAudioCtx.state === 'suspended') {
+            flappyAudioCtx.resume().catch(() => {});
+          }
+          return flappyAudioCtx;
+        }
+
+        // Petit claquement de dents doux (flap)
+        function playTeethClack() {
+          if (timerMuted) return;
+          try {
+            const a = getAudioCtx();
+            if (!a) return;
+            const now = a.currentTime;
+            // Bref "clac" filtré très doux
+            const bufSize = Math.floor(a.sampleRate * 0.028);
+            const buf = a.createBuffer(1, bufSize, a.sampleRate);
+            const data = buf.getChannelData(0);
+            for (let i = 0; i < bufSize; i++) {
+              data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (bufSize * 0.25));
+            }
+            const noise = a.createBufferSource();
+            noise.buffer = buf;
+            const filter = a.createBiquadFilter();
+            filter.type = 'bandpass';
+            filter.frequency.setValueAtTime(1650, now);
+            filter.Q.value = 3.2;
+            const g = a.createGain();
+            g.gain.setValueAtTime(0.16, now);
+            g.gain.exponentialRampToValueAtTime(0.001, now + 0.028);
+            noise.connect(filter); filter.connect(g); g.connect(a.destination);
+            noise.start(now);
+
+            // Micro pop boisé très léger
+            const osc = a.createOscillator();
+            const og = a.createGain();
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(620, now);
+            osc.frequency.exponentialRampToValueAtTime(280, now + 0.03);
+            og.gain.setValueAtTime(0.07, now);
+            og.gain.exponentialRampToValueAtTime(0.001, now + 0.032);
+            osc.connect(og); og.connect(a.destination);
+            osc.start(now); osc.stop(now + 0.035);
+          } catch (e) {}
+        }
+
+        // Son joyeux de point marqué
+        function playScoreSound() {
+          if (timerMuted) return;
+          try {
+            const a = getAudioCtx();
+            if (!a) return;
+            const now = a.currentTime;
+            [660, 880].forEach((freq, idx) => {
+              const o = a.createOscillator();
+              const g = a.createGain();
+              o.type = 'sine';
+              o.frequency.value = freq;
+              g.gain.setValueAtTime(0.08, now + idx * 0.06);
+              g.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.06 + 0.09);
+              o.connect(g); g.connect(a.destination);
+              o.start(now + idx * 0.06); o.stop(now + idx * 0.06 + 0.1);
+            });
+          } catch (e) {}
+        }
+
+        // Gros bruit de CROC (morsure croustillante dans le burger)
+        function playCrocSound() {
+          if (timerMuted) return;
+          try {
+            const a = getAudioCtx();
+            if (!a) return;
+            const now = a.currentTime;
+            // Deux temps de croc croustillant ("CR-OC!")
+            [0, 0.085].forEach((offset, idx) => {
+              const dur = idx === 0 ? 0.09 : 0.14;
+              const bufSize = Math.floor(a.sampleRate * dur);
+              const buf = a.createBuffer(1, bufSize, a.sampleRate);
+              const data = buf.getChannelData(0);
+              for (let i = 0; i < bufSize; i++) {
+                // Enveloppe crépitante façon chips/burger
+                const crackle = (i % 19 < 4) ? 1.4 : 0.7;
+                data[i] = (Math.random() * 2 - 1) * crackle * Math.exp(-i / (bufSize * 0.42));
+              }
+              const srcNode = a.createBufferSource();
+              srcNode.buffer = buf;
+              const bp = a.createBiquadFilter();
+              bp.type = 'bandpass';
+              bp.frequency.setValueAtTime(idx === 0 ? 1100 : 850, now + offset);
+              bp.Q.value = 1.4;
+              const g = a.createGain();
+              g.gain.setValueAtTime(0.32, now + offset);
+              g.gain.exponentialRampToValueAtTime(0.001, now + offset + dur);
+              srcNode.connect(bp); bp.connect(g); g.connect(a.destination);
+              srcNode.start(now + offset);
+            });
+            // Petit "chomp" grave en dessous
+            const osc = a.createOscillator();
+            const og = a.createGain();
+            osc.type = 'sawtooth';
+            osc.frequency.setValueAtTime(220, now);
+            osc.frequency.exponentialRampToValueAtTime(75, now + 0.16);
+            og.gain.setValueAtTime(0.11, now);
+            og.gain.exponentialRampToValueAtTime(0.001, now + 0.17);
+            osc.connect(og); og.connect(a.destination);
+            osc.start(now); osc.stop(now + 0.18);
+          } catch (e) {}
+        }
+
+        function resetGame() {
+          score = 0;
+          frame = 0;
+          mouth = { x: Math.round(W * 0.27), y: Math.round(H * 0.48), vy: 0, r: 16 };
+          pipes = [];
+          scoreEl.textContent = '0';
+        }
+
+        function flap() {
+          if (!running) return;
+          mouth.vy = -4.2;
+          playTeethClack();
+        }
+
+        function spawnPipe() {
+          const gap = Math.max(126, 150 - Math.floor(score * 0.9));
+          const minTop = 44;
+          const maxTop = H - gap - 54;
+          const topH = Math.floor(minTop + Math.random() * Math.max(20, maxTop - minTop));
+          pipes.push({ x: W + 24, w: 50, topH, gap, passed: false });
+        }
+
+        function drawRoundedRect(x, y, w, h, r) {
+          const rad = Math.min(r, w / 2, h / 2);
+          ctx.beginPath();
+          ctx.moveTo(x + rad, y);
+          ctx.lineTo(x + w - rad, y);
+          ctx.quadraticCurveTo(x + w, y, x + w, y + rad);
+          ctx.lineTo(x + w, y + h - rad);
+          ctx.quadraticCurveTo(x + w, y + h, x + w - rad, y + h);
+          ctx.lineTo(x + rad, y + h);
+          ctx.quadraticCurveTo(x, y + h, x, y + h - rad);
+          ctx.lineTo(x, y + rad);
+          ctx.quadraticCurveTo(x, y, x + rad, y);
+          ctx.closePath();
+        }
+
+        // Tuyau-burger géant allongé (style tuyau Flappy Bird)
+        function drawBurgerPipe(x, yStart, yEnd, isTop) {
+          const h = yEnd - yStart;
+          if (h <= 0) return;
+          const bodyW = 46;
+          const lipW = 54;
+          const bodyX = x + (50 - bodyW) / 2;
+          const lipX = x + (50 - lipW) / 2;
+          const bunH = Math.min(26, Math.max(16, h * 0.35));
+
+          // 1. Corps allongé du tuyau (couches de burger qui s'étirent)
+          const bodyY = isTop ? yStart : yStart + bunH - 2;
+          const bodyH = Math.max(0, h - bunH + 2);
+          if (bodyH > 0) {
+            ctx.save();
+            ctx.beginPath();
+            ctx.rect(bodyX, bodyY, bodyW, bodyH);
+            ctx.clip();
+
+            // Fond pain/steak chaud
+            ctx.fillStyle = '#733D22';
+            ctx.fillRect(bodyX, bodyY, bodyW, bodyH);
+
+            // Bandes répétées façon méga-burger allongé (steak, cheddar, salade, tomate)
+            const layers = [
+              { h: 14, color: '#6F3A20' }, // steak grillé
+              { h: 5, color: '#F6BE3B' },  // cheddar
+              { h: 6, color: '#68B04D' },  // laitue
+              { h: 6, color: '#E24B42' },  // tomate
+              { h: 4, color: '#F9D89C' }   // sauce/oignon
+            ];
+            let curY = bodyY;
+            let li = 0;
+            while (curY < bodyY + bodyH) {
+              const lay = layers[li % layers.length];
+              ctx.fillStyle = lay.color;
+              ctx.fillRect(bodyX, curY, bodyW, lay.h);
+              curY += lay.h;
+              li++;
+            }
+
+            // Reflet lumineux gauche + ombre droite pour volume 3D propre
+            const shade = ctx.createLinearGradient(bodyX, 0, bodyX + bodyW, 0);
+            shade.addColorStop(0, 'rgba(255,255,255,0.22)');
+            shade.addColorStop(0.28, 'rgba(255,255,255,0.04)');
+            shade.addColorStop(0.75, 'rgba(0,0,0,0.06)');
+            shade.addColorStop(1, 'rgba(0,0,0,0.22)');
+            ctx.fillStyle = shade;
+            ctx.fillRect(bodyX, bodyY, bodyW, bodyH);
+            ctx.restore();
+
+            ctx.strokeStyle = '#522916';
+            ctx.lineWidth = 1.6;
+            ctx.strokeRect(bodyX, bodyY, bodyW, bodyH);
+          }
+
+          // 2. Rebord du tuyau = Pain burger doré au sésame (comme le rebord du tuyau Flappy Bird)
+          const bunY = isTop ? (yEnd - bunH) : yStart;
+          const bunGrad = ctx.createLinearGradient(lipX, bunY, lipX + lipW, bunY);
+          bunGrad.addColorStop(0, '#F4BD76');
+          bunGrad.addColorStop(0.45, '#E49C49');
+          bunGrad.addColorStop(1, '#C57B2C');
+          ctx.fillStyle = bunGrad;
+          drawRoundedRect(lipX, bunY, lipW, bunH, 10);
+          ctx.fill();
+          ctx.strokeStyle = '#7A4517';
+          ctx.lineWidth = 1.8;
+          ctx.stroke();
+
+          // Graines de sésame sur le pain
+          ctx.fillStyle = '#FFF7E4';
+          const seeds = [0.22, 0.42, 0.62, 0.80];
+          seeds.forEach((ratio, idx) => {
+            ctx.beginPath();
+            ctx.ellipse(lipX + lipW * ratio, bunY + bunH * (idx % 2 === 0 ? 0.38 : 0.62), 3, 1.5, idx % 2 === 0 ? -0.3 : 0.3, 0, Math.PI * 2);
+            ctx.fill();
+          });
+        }
+
+        function drawScene() {
+          // Soft pink sky gradient
+          const grad = ctx.createLinearGradient(0, 0, 0, H);
+          grad.addColorStop(0, '#FFF5F7');
+          grad.addColorStop(1, '#FCE2E9');
+          ctx.fillStyle = grad;
+          ctx.fillRect(0, 0, W, H);
+
+          // Decorative soft clouds
+          ctx.fillStyle = 'rgba(255,255,255,0.68)';
+          ctx.beginPath(); ctx.arc(W * 0.22, 62, 24, 0, Math.PI * 2); ctx.arc(W * 0.28, 56, 20, 0, Math.PI * 2); ctx.fill();
+          ctx.beginPath(); ctx.arc(W * 0.76, 95, 22, 0, Math.PI * 2); ctx.arc(W * 0.82, 88, 18, 0, Math.PI * 2); ctx.fill();
+
+          // Tuyaux-burgers allongés
+          pipes.forEach(p => {
+            drawBurgerPipe(p.x, 0, p.topH, true);
+            drawBurgerPipe(p.x, p.topH + p.gap, H, false);
+          });
+
+          // Bouche toute seule (sans rond autour !)
+          ctx.save();
+          ctx.translate(mouth.x, mouth.y);
+          const tilt = Math.max(-0.42, Math.min(0.5, mouth.vy * 0.08));
+          ctx.rotate(tilt);
+          ctx.shadowColor = 'rgba(58, 35, 43, 0.2)';
+          ctx.shadowBlur = 6;
+          ctx.shadowOffsetY = 2;
+          ctx.font = '34px sans-serif';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText('👄', 0, 2);
+          ctx.restore();
+        }
+
+        function gameOver() {
+          running = false;
+          cancelAnimationFrame(flappyAnimId);
+          flappyAnimId = null;
+          playCrocSound();
+          if (score > (state.flappyBest || 0)) {
+            state.flappyBest = score;
+            saveState();
+            bestEl.textContent = String(score);
+          }
+          ovTitle.textContent = `Oups ! Score : ${score}`;
+          ovSub.textContent = score >= 5 ? 'Pas mal du tout ! Les burgers ne t\'ont pas eue vite 💅' : 'Un burger t\'a attrapée ! Retente ta chance.';
+          startBtn.textContent = 'Rejouer';
+          overlay.classList.remove('hidden');
+        }
+
+        function loop() {
+          if (!running) return;
+          frame++;
+          const speed = Math.min(3.15, 1.95 + score * 0.055);
+          if ((frame === 25 && pipes.length === 0) || (pipes.length > 0 && W - pipes[pipes.length - 1].x >= 225)) {
+            spawnPipe();
+          }
+
+          mouth.vy = Math.min(4.2, mouth.vy + 0.16);
+          mouth.y += mouth.vy;
+
+          for (let i = pipes.length - 1; i >= 0; i--) {
+            const p = pipes[i];
+            p.x -= speed;
+            if (!p.passed && p.x + p.w < mouth.x) {
+              p.passed = true;
+              score++;
+              scoreEl.textContent = String(score);
+              playScoreSound();
+            }
+            // Collision check (forgiving hitbox)
+            const hitX = mouth.x + mouth.r - 6 > p.x + 8 && mouth.x - mouth.r + 6 < p.x + p.w - 8;
+            const hitY = mouth.y - mouth.r + 6 < p.topH || mouth.y + mouth.r - 6 > p.topH + p.gap;
+            if (hitX && hitY) {
+              drawScene();
+              gameOver();
+              return;
+            }
+            if (p.x + p.w < -20) pipes.splice(i, 1);
+          }
+
+          if (mouth.y - mouth.r < 0 || mouth.y + mouth.r > H) {
+            drawScene();
+            gameOver();
+            return;
+          }
+
+          drawScene();
+          flappyAnimId = requestAnimationFrame(loop);
+        }
+
+        function startGame() {
+          cancelAnimationFrame(flappyAnimId);
+          resizeCanvas();
+          resetGame();
+          overlay.classList.add('hidden');
+          running = true;
+          flap();
+          flappyAnimId = requestAnimationFrame(loop);
+        }
+
+        drawScene();
+
+        startBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          startGame();
+        });
+        canvas.addEventListener('pointerdown', (e) => {
+          e.preventDefault();
+          flap();
+        });
+        muteBtn.addEventListener('click', () => {
+          timerMuted = !timerMuted;
+          muteBtn.textContent = timerMuted ? '🔇 Muet' : '🔊 Son';
+        });
+        flappyKeyHandler = (e) => {
+          if (e.code === 'Space' || e.code === 'ArrowUp') {
+            e.preventDefault();
+            if (!running) startGame();
+            else flap();
+          }
+        };
+        window.addEventListener('keydown', flappyKeyHandler);
+      });
+    }
+
+    // ==================== MODAL: SWAP MEAL (AVEC RECHERCHE + FAVORIS) ====================
     function openSwapModal(iso, slot) {
       const dayData = getDayData(iso);
       const currentId = dayData[slot];
@@ -786,29 +1772,36 @@
       const slotLabel = slot === 'pdj' ? 'Petit-déj' : (slot === 'midi' ? 'Midi' : 'Soir');
       const isExpressSlot = (dayData.dow === 1 || dayData.dow === 2) && slot === 'midi';
       const isWorkMicroSlot = dayData.work && slot === 'midi';
+      const isDoubleSoir = slot === 'soir' && dayData.soirDouble;
 
       let activeFilter = 'recommandes';
+      let swapQuery = '';
 
       function getFilteredRecipes() {
-        const pool = Object.values(RECIPES).filter(r => isPdj ? r.category === 'pdj' : r.category === 'main');
+        let pool = Object.values(RECIPES).filter(r => isPdj ? r.category === 'pdj' : r.category === 'main');
+        if (swapQuery.trim()) {
+          pool = pool.filter(r => matchesSearch(r, swapQuery.trim()));
+        }
         if (isPdj) return pool;
+        if (activeFilter === 'favoris') return pool.filter(r => state.favorites.includes(r.id));
         if (activeFilter === 'express') return pool.filter(r => r.time <= 10);
         if (activeFilter === 'micro') return pool.filter(r => r.tupperware || r.tags.includes('Sans cuisson'));
         if (activeFilter === 'airfryer') return pool.filter(r => r.tags.includes('Air Fryer'));
         if (activeFilter === 'recommandes') {
           if (isExpressSlot) return pool.filter(r => r.time <= 10);
-          if (isWorkMicroSlot) return pool.filter(r => r.tupperware || r.tags.includes('Sans cuisson'));
+          if (isWorkMicroSlot || isDoubleSoir) return pool.filter(r => r.tupperware || r.tags.includes('Sans cuisson'));
         }
         return pool;
       }
 
-      function renderSwapInner() {
+      function renderSwapInner(keepFocus = false) {
         const list = getFilteredRecipes();
         const filtersHtml = isPdj ? '' : `
           <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1">
             ${[
-              ['recommandes', isExpressSlot ? '⚡ Adaptés (≤10 min)' : (isWorkMicroSlot ? '🥡 Adaptés travail' : '✨ Tous')],
-              ['tous', 'Tous les plats'],
+              ['recommandes', isExpressSlot ? '⚡ Adaptés (≤10 min)' : (isWorkMicroSlot || isDoubleSoir ? '🥡 Adaptés Tupp/Taf' : '✨ Tous (24)')],
+              ['tous', 'Tous'],
+              ['favoris', '⭐ Favoris'],
               ['express', '≤ 10 min'],
               ['airfryer', 'Air Fryer'],
               ['micro', 'Micro-ondes']
@@ -818,14 +1811,15 @@
           </div>
         `;
 
-        const cardsHtml = list.map(r => {
+        const cardsHtml = list.length ? list.map(r => {
           const isCurrent = r.id === currentId;
+          const isFav = state.favorites.includes(r.id);
           return `
             <button type="button" data-pick="${r.id}" class="pick-recipe tap w-full text-left p-3.5 rounded-2xl border flex items-center justify-between gap-3 cursor-pointer ${isCurrent ? 'bg-emerald-50/70 border-emerald-400' : 'bg-white border-gray-200 hover:border-emerald-300'}">
               <div class="flex items-center gap-3 min-w-0">
                 <span class="text-2xl shrink-0">${r.emoji}</span>
                 <div class="min-w-0">
-                  <p class="text-sm font-bold text-gray-900 truncate">${r.title}</p>
+                  <p class="text-sm font-bold text-gray-900 truncate">${isFav ? '⭐ ' : ''}${r.title}</p>
                   <p class="text-xs text-gray-500 mt-0.5">⏱ ${r.time} min · 💪 ~${r.prot} g prot · ${r.equipment}</p>
                 </div>
               </div>
@@ -834,24 +1828,36 @@
               </span>
             </button>
           `;
-        }).join('');
+        }).join('') : `<p class="text-center text-xs text-gray-400 py-6">Aucune recette ne correspond à ce filtre.</p>`;
 
         const bodyHtml = `
-          <div class="flex items-center justify-between gap-2">
-            <p class="text-xs text-gray-500">Changement uniquement pour le <strong>${formatShortDate(iso)}</strong> :</p>
-            <button type="button" id="btn-random-swap" class="tap shrink-0 px-3 py-1.5 rounded-xl bg-emerald-50 text-emerald-700 text-xs font-bold flex items-center gap-1 cursor-pointer">
+          ${isDoubleSoir ? `<div class="px-3 py-2 rounded-xl bg-amber-50 border border-amber-200/80 text-[11px] font-medium text-amber-800">🥡 Soirée <strong>×2</strong> : ce choix mettra aussi à jour ton tupperware de demain midi.</div>` : ''}
+          <div class="flex items-center gap-2">
+            <input id="swap-search-input" type="text" value="${swapQuery.replace(/"/g, '&quot;')}" placeholder="Chercher (ex: poulet, riz, wraps...)" class="flex-1 px-3.5 py-2 rounded-xl bg-gray-100 text-xs sm:text-sm focus:outline-none focus:bg-white focus:ring-2 focus:ring-emerald-500/30" />
+            <button type="button" id="btn-random-swap" class="tap shrink-0 px-3 py-2 rounded-xl bg-emerald-50 text-emerald-700 text-xs font-bold flex items-center gap-1 cursor-pointer">
               <span>🎲</span><span>Surprise</span>
             </button>
           </div>
           ${filtersHtml}
-          <div class="space-y-2">${cardsHtml}</div>
+          <div id="swap-list-container" class="space-y-2">${cardsHtml}</div>
         `;
 
         openModal(`${formatHumanDate(iso)} · ${slotLabel}`, 'Changer de repas', bodyHtml, (body) => {
+          const inp = body.querySelector('#swap-search-input');
+          if (keepFocus && inp) {
+            inp.focus();
+            inp.setSelectionRange(inp.value.length, inp.value.length);
+          }
+          if (inp) {
+            inp.addEventListener('input', (e) => {
+              swapQuery = e.target.value;
+              renderSwapInner(true);
+            });
+          }
           body.querySelectorAll('.swap-filter').forEach(btn => {
             btn.addEventListener('click', () => {
               activeFilter = btn.dataset.sf;
-              renderSwapInner();
+              renderSwapInner(false);
             });
           });
           body.querySelectorAll('.pick-recipe').forEach(btn => {
@@ -879,7 +1885,7 @@
         });
       }
 
-      renderSwapInner();
+      renderSwapInner(false);
     }
 
     // ==================== MODAL: RESTO ====================
@@ -921,16 +1927,13 @@
       });
     }
 
-    // ==================== VIEW 1: PLANNING (SEMAINE & MOIS) ====================
+    // ==================== VIEW 1: PLANNING (SEMAINE A/B & MOIS) ====================
     function renderPlanningView() {
-      const selDate = parseIsoDate(state.selectedDate);
       const dayData = getDayData(state.selectedDate);
       const dayHabits = state.habits[state.selectedDate] || { water: false, noSnack: false, pdj: false, midi: false, soir: false };
-
       const [viewY, viewM] = state.viewMonth.split('-').map(Number);
       const monthTitle = `${MONTH_FULL[viewM - 1]} ${viewY}`;
 
-      // Calendar block: Week strip OR full Month grid
       let calendarGridHtml = '';
       if (state.calendarMode === 'week') {
         const monIso = getMondayIso(state.selectedDate);
@@ -947,7 +1950,7 @@
                 const isToday = iso === TODAY_ISO;
                 const h = state.habits[iso] || {};
                 const allMealsDone = h.pdj && h.midi && h.soir;
-                const isWork = WEEKLY_TEMPLATE[d.getDay()].work;
+                const isWork = WEEKLY_TEMPLATES.A[d.getDay()].work;
                 return `
                   <button type="button" data-pick-date="${iso}" class="pick-date tap py-2 rounded-2xl flex flex-col items-center justify-center gap-0.5 cursor-pointer border ${isSel ? 'bg-gray-900 border-gray-900 text-white shadow-xs' : (isToday ? 'bg-emerald-50 border-emerald-300 text-emerald-900' : 'bg-white border-gray-200/70 text-gray-700')}">
                     <span class="text-[10px] font-semibold ${isSel ? 'text-gray-300' : 'text-gray-400'}">${DAY_SHORT[d.getDay()]}</span>
@@ -966,10 +1969,9 @@
           </div>
         `;
       } else {
-        // Full Month Grid
         const firstDay = new Date(viewY, viewM - 1, 1);
         const daysInMonth = new Date(viewY, viewM, 0).getDate();
-        const startOffset = (firstDay.getDay() + 6) % 7; // 0 = Lundi
+        const startOffset = (firstDay.getDay() + 6) % 7;
         const cells = [];
         for (let i = 0; i < startOffset; i++) cells.push('');
         for (let d = 1; d <= daysInMonth; d++) {
@@ -978,7 +1980,7 @@
           const isSel = iso === state.selectedDate;
           const isToday = iso === TODAY_ISO;
           const isGymEnd = iso === '2027-02-15';
-          const isWork = WEEKLY_TEMPLATE[dow].work;
+          const isWork = WEEKLY_TEMPLATES.A[dow].work;
           const h = state.habits[iso] || {};
           const done = h.pdj && h.midi && h.soir;
           cells.push(`
@@ -1001,7 +2003,7 @@
             <div class="grid grid-cols-7 gap-1">${cells.join('')}</div>
             <div class="flex items-center justify-center gap-3 pt-1 text-[10px] text-gray-400">
               <span class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>Taf micro-ondes</span>
-              <span class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Journée validée</span>
+              <span class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Validée</span>
               <span class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>15 fév. fin salle</span>
             </div>
           </div>
@@ -1050,7 +2052,6 @@
         : '';
 
       return `
-        <!-- Calendar Card -->
         <div class="bg-white rounded-3xl p-4 border border-black/5 shadow-[0_1px_3px_rgba(0,0,0,0.03)] space-y-3">
           <div class="flex items-center justify-between gap-2">
             <div class="flex items-center gap-1.5">
@@ -1058,6 +2059,7 @@
                 <button type="button" id="btn-prev-month" class="tap w-7 h-7 rounded-full bg-gray-100 flex items-center justify-center text-gray-700 cursor-pointer"><i data-lucide="chevron-left" class="w-4 h-4"></i></button>
               ` : ''}
               <span class="text-sm font-bold text-gray-900">${monthTitle}</span>
+              <span class="px-2 py-0.5 rounded-full bg-gray-100 text-gray-500 text-[10px] font-bold">Sem. ${dayData.parity}</span>
               ${state.calendarMode === 'month' ? `
                 <button type="button" id="btn-next-month" class="tap w-7 h-7 rounded-full bg-gray-100 flex items-center justify-center text-gray-700 cursor-pointer"><i data-lucide="chevron-right" class="w-4 h-4"></i></button>
               ` : ''}
@@ -1077,15 +2079,14 @@
           ${calendarGridHtml}
         </div>
 
-        <!-- Selected Day Header + Quick Habits -->
         <div class="flex items-center justify-between gap-2 px-1">
           <div class="min-w-0">
             <h2 class="text-base font-bold text-gray-900 capitalize truncate">${formatHumanDate(state.selectedDate)}</h2>
             <p class="text-xs text-gray-500">${dayData.badge}${state.selectedDate === '2027-02-15' ? ' · 🏋️ Dernier jour salle' : ''}</p>
           </div>
           <div class="flex items-center gap-1.5 shrink-0">
-            <button type="button" data-habit="water" class="habit-btn tap px-2.5 py-1.5 rounded-full text-xs font-semibold border cursor-pointer ${dayHabits.water ? 'bg-sky-500 border-sky-500 text-white' : 'bg-white border-gray-200 text-gray-600'}">
-              💧 1,5 L
+            <button type="button" id="btn-water-glass" class="tap px-2.5 py-1.5 rounded-full text-xs font-semibold border cursor-pointer ${(dayHabits.waterCount || 0) >= 8 ? 'bg-emerald-600 border-emerald-600 text-white' : 'bg-white border-gray-200 text-gray-600'}">
+              💧 ${dayHabits.waterCount || 0}/8
             </button>
             <button type="button" data-habit="noSnack" class="habit-btn tap px-2.5 py-1.5 rounded-full text-xs font-semibold border cursor-pointer ${dayHabits.noSnack ? 'bg-emerald-600 border-emerald-600 text-white' : 'bg-white border-gray-200 text-gray-600'}">
               ✓ Zéro craquage
@@ -1093,65 +2094,133 @@
           </div>
         </div>
 
-        <!-- Meal Cards -->
         <div class="space-y-3">
           ${mealCard('pdj', 'Petit-déj', dayData.pdj)}
           ${mealCard('midi', 'Midi', dayData.midi, midiBadge)}
           ${mealCard('soir', 'Soir', dayData.soir, soirBadge)}
         </div>
 
-        <!-- Anti-craving Tip -->
-        <div class="rounded-2xl bg-white/80 border border-black/5 p-3.5 flex items-center gap-3">
-          <span class="text-xl shrink-0">🍎</span>
-          <p class="text-xs text-gray-600 leading-relaxed">
-            <strong class="text-gray-900">Si vrai creux à 16h :</strong> 1 pomme ou 1 compote sans sucre + 1–2 carrés de chocolat noir 70 % (ou 1 œuf dur).
-          </p>
+        ${(() => {
+          const ci = state.checkins[state.selectedDate] || {};
+          // 7-day average energy
+          const energies = [];
+          for (let k = 0; k < 7; k++) {
+            const c = state.checkins[addDays(state.selectedDate, -k)];
+            if (c && c.energy) energies.push(c.energy);
+          }
+          const avgEnergy = energies.length ? (energies.reduce((a, b) => a + b, 0) / energies.length).toFixed(1).replace('.', ',') : null;
+          const moods = [['😌', 'Top'], ['🙂', 'Bien'], ['😴', 'Fatigué'], ['😣', 'Stressé']];
+          const sleeps = ['< 6h', '6–7h', '7–8h', '8h+'];
+          return `
+            <div class="rounded-3xl bg-white border border-black/5 p-4 space-y-3 shadow-[0_1px_3px_rgba(58,35,43,0.03)]">
+              <div class="flex items-center justify-between">
+                <h3 class="text-xs font-bold uppercase tracking-wider text-emerald-700">Mon ressenti du jour</h3>
+                ${avgEnergy ? `<span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700">Moy. 7j : ${avgEnergy}/5</span>` : `<span class="text-[11px] text-gray-400">3 clics rapides</span>`}
+              </div>
+              <div class="space-y-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-semibold text-gray-500">Humeur</span>
+                  <div class="flex gap-1.5">
+                    ${moods.map(([em, lbl]) => `
+                      <button type="button" data-ci-field="mood" data-ci-val="${lbl}" class="ci-btn tap px-2.5 py-1 rounded-full text-xs font-semibold border cursor-pointer ${ci.mood === lbl ? 'bg-emerald-600 border-emerald-600 text-white' : 'bg-gray-50 border-gray-200 text-gray-600'}">${em} ${lbl}</button>
+                    `).join('')}
+                  </div>
+                </div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-semibold text-gray-500">Énergie</span>
+                  <div class="flex gap-1.5">
+                    ${[1, 2, 3, 4, 5].map(n => `
+                      <button type="button" data-ci-field="energy" data-ci-val="${n}" class="ci-btn tap w-8 h-7 rounded-full text-xs font-bold border cursor-pointer ${ci.energy === n ? 'bg-emerald-600 border-emerald-600 text-white' : 'bg-gray-50 border-gray-200 text-gray-600'}">${n}</button>
+                    `).join('')}
+                  </div>
+                </div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-semibold text-gray-500">Sommeil</span>
+                  <div class="flex gap-1.5">
+                    ${sleeps.map(sl => `
+                      <button type="button" data-ci-field="sleep" data-ci-val="${sl}" class="ci-btn tap px-2.5 py-1 rounded-full text-xs font-semibold border cursor-pointer ${ci.sleep === sl ? 'bg-emerald-600 border-emerald-600 text-white' : 'bg-gray-50 border-gray-200 text-gray-600'}">${sl}</button>
+                    `).join('')}
+                  </div>
+                </div>
+              </div>
+            </div>
+          `;
+        })()}
+
+        <div class="rounded-3xl bg-white border border-black/5 p-4 space-y-2.5 shadow-[0_1px_3px_rgba(43,36,32,0.03)]">
+          <div class="flex items-center gap-2.5">
+            <span class="text-lg shrink-0">✨</span>
+            <p class="text-xs font-medium italic text-gray-600">${["Doucement mais sûrement — chaque repas équilibré compte.", "Ton énergie d'abord, la balance ensuite.", "Simple, bon, rassasiant : zéro frustration aujourd'hui.", "Un pas après l'autre, tu construis une vraie routine.", "Nourris ton corps, hydrate-toi, respire.", "Fais simple, profite de ta journée.", "Prends soin de toi sans pression."][dayData.dow]}</p>
+          </div>
+          <div class="pt-2 border-t border-gray-100 flex items-center gap-2.5">
+            <span class="text-lg shrink-0">🍎</span>
+            <p class="text-xs text-gray-500 leading-relaxed">
+              <strong class="text-gray-800">Creux à 16h :</strong> 1 pomme ou compote sans sucre + 1–2 carrés de chocolat noir 70 % (ou 1 œuf dur).
+            </p>
+          </div>
         </div>
       `;
     }
 
-    // ==================== VIEW 2: RECETTES ====================
+    // ==================== VIEW 2: RECETTES (30 RECETTES + RECHERCHE + FAVORIS) ====================
     function renderRecettesView() {
-      const filters = ['Toutes', 'Express', 'Air Fryer', 'Micro-ondes', 'Petit-déj', 'Anti-flemme'];
+      const filters = ['Toutes', '⭐ Favoris', 'Express', 'Air Fryer', 'Micro-ondes', 'Petit-déj', 'Anti-flemme', 'Végé / Œufs', 'Budget mini'];
       const pillsHtml = filters.map(f => `
         <button type="button" data-rf="${f}" class="rf-btn tap shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold cursor-pointer ${state.recipeFilter === f ? 'bg-gray-900 text-white' : 'bg-white border border-gray-200 text-gray-600'}">${f}</button>
       `).join('');
 
-      const list = Object.values(RECIPES).filter(r => state.recipeFilter === 'Toutes' || r.tags.includes(state.recipeFilter));
+      const list = Object.values(RECIPES).filter(r => {
+        if (!matchesSearch(r, state.recipeSearch.trim())) return false;
+        if (state.recipeFilter === 'Toutes') return true;
+        if (state.recipeFilter === '⭐ Favoris') return state.favorites.includes(r.id);
+        return r.tags.includes(state.recipeFilter);
+      });
 
-      const cardsHtml = list.map(r => `
-        <button type="button" data-open-recipe="${r.id}" class="open-recipe-btn tap w-full text-left bg-white rounded-3xl p-4 border border-black/5 shadow-[0_1px_3px_rgba(0,0,0,0.03)] flex items-center gap-3.5 cursor-pointer">
-          <div class="w-12 h-12 rounded-2xl bg-gray-50 border border-gray-100 flex items-center justify-center text-2xl shrink-0">${r.emoji}</div>
-          <div class="min-w-0 flex-1">
-            <h3 class="text-sm font-bold text-gray-900 leading-snug">${r.title}</h3>
-            <p class="text-xs text-gray-500 mt-0.5">⏱ ${r.time} min · 💪 ~${r.prot} g prot · ${r.equipment}</p>
-            <div class="flex flex-wrap gap-1 mt-1.5">
-              ${r.tags.slice(0, 3).map(t => `<span class="px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[10px] font-semibold">${t}</span>`).join('')}
-            </div>
+      const cardsHtml = list.length ? list.map(r => {
+        const isFav = state.favorites.includes(r.id);
+        return `
+          <div class="bg-white rounded-3xl p-4 border border-black/5 shadow-[0_1px_3px_rgba(0,0,0,0.03)] flex items-center gap-3">
+            <button type="button" data-open-recipe="${r.id}" class="open-recipe-btn tap flex items-center gap-3.5 flex-1 min-w-0 text-left cursor-pointer">
+              <div class="w-12 h-12 rounded-2xl bg-gray-50 border border-gray-100 flex items-center justify-center text-2xl shrink-0">${r.emoji}</div>
+              <div class="min-w-0 flex-1">
+                <h3 class="text-sm font-bold text-gray-900 leading-snug">${r.title}</h3>
+                <p class="text-xs text-gray-500 mt-0.5">⏱ ${r.time} min · 💪 ~${r.prot} g prot · ${r.equipment}</p>
+                <div class="flex flex-wrap gap-1 mt-1.5">
+                  ${r.tags.slice(0, 3).map(t => `<span class="px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 text-[10px] font-semibold">${t}</span>`).join('')}
+                </div>
+              </div>
+            </button>
+            <button type="button" data-fav-recipe="${r.id}" class="fav-btn tap w-9 h-9 rounded-full flex items-center justify-center shrink-0 text-base cursor-pointer ${isFav ? 'bg-amber-50 text-amber-500' : 'text-gray-300 hover:text-amber-400'}" aria-label="Favori">
+              ${isFav ? '★' : '☆'}
+            </button>
           </div>
-          <i data-lucide="chevron-right" class="w-4 h-4 text-gray-300 shrink-0"></i>
-        </button>
-      `).join('');
+        `;
+      }).join('') : `<div class="bg-white rounded-3xl p-8 text-center text-sm text-gray-400 border border-black/5">Aucune recette trouvée pour cette recherche.</div>`;
 
       return `
+        <div class="relative">
+          <input id="recipe-search-input" type="text" value="${state.recipeSearch.replace(/"/g, '&quot;')}" placeholder="🔍 Chercher un plat ou ingrédient (poulet, thon, wraps...)" class="w-full px-4 py-3 rounded-2xl bg-white border border-gray-200 text-sm focus:outline-none focus:border-emerald-500 shadow-2xs" />
+          ${state.recipeSearch ? `<button type="button" id="btn-clear-search" class="absolute right-3 top-1/2 -translate-y-1/2 text-xs font-bold text-gray-400 hover:text-gray-700 px-2 py-1 cursor-pointer">Effacer</button>` : ''}
+        </div>
         <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1">${pillsHtml}</div>
+        <p class="text-xs font-semibold text-gray-400 px-1">${list.length} recette${list.length > 1 ? 's' : ''} affichée${list.length > 1 ? 's' : ''}</p>
         <div class="space-y-2.5">${cardsHtml}</div>
       `;
     }
 
-    // ==================== VIEW 3: COURSES PAR REPAS (FLEXIBLE) ====================
+    // ==================== VIEW 3: COURSES (LISTE LINEAIRE PAR RAYONS + PAR REPAS) ====================
     function buildMealsForShopRange() {
       const meals = [];
       const startIso = state.shopStartDate || TODAY_ISO;
       for (let i = 0; i < state.shopRangeDays; i++) {
         const iso = addDays(startIso, i);
         const day = getDayData(iso);
-        // Midi: skip if it's a leftover from yesterday's ×2 AND yesterday is also in this range
         const skipMidiLeftover = day.midiIsLeftover && i > 0;
         if (!skipMidiLeftover && RECIPES[day.midi]) {
           meals.push({
             key: `${iso}_midi_${day.midi}`,
             iso,
+            slot: 'midi',
             slotLabel: `${formatShortDate(iso)} · Midi`,
             recipe: RECIPES[day.midi],
             mult: 1
@@ -1161,6 +2230,7 @@
           meals.push({
             key: `${iso}_soir_${day.soir}`,
             iso,
+            slot: 'soir',
             slotLabel: `${formatShortDate(iso)} · Soir`,
             recipe: RECIPES[day.soir],
             mult: day.soirDouble ? 2 : 1
@@ -1170,99 +2240,182 @@
       return meals;
     }
 
+    const AISLE_ORDER = [
+      { id: 'produce', label: '🥬 Fruits & Légumes' },
+      { id: 'fresh', label: '🥩 Frais & Protéines' },
+      { id: 'frozen', label: '❄️ Surgelés' },
+      { id: 'grocery', label: '🍝 Épicerie & Conserves' },
+      { id: 'pantry', label: '🧂 Sauces & Placard (à vérifier)' }
+    ];
+
+    function normalizeIngredient(ing, mult) {
+      const raw = (ing.name || '').toLowerCase();
+      const qty = (ing.qty || 0) * mult;
+      const unit = ing.unit || '';
+
+      // Helper to keep clean canonical definitions
+      const make = (key, label, aisle, q, u, hintFn = null) => ({ key, label, aisle, qty: q, unit: u, hintFn });
+
+      // Skip pure water
+      if (raw === 'eau') return null;
+
+      // Fruits & Légumes
+      if (raw.includes('pommes de terre')) return make('pdt', 'Pommes de terre', 'produce', qty, 'g');
+      if (raw.includes('patate douce')) return make('patate-douce', 'Patates douces', 'produce', qty, 'g');
+      if (raw.includes('courgette')) return make('courgettes', 'Courgettes', 'produce', qty, 'g');
+      if (raw.includes('salade') || raw.includes('crudités')) return make('salade', 'Salade, concombre & tomates', 'produce', unit === 'g' ? qty : 100 * mult, 'g');
+      if (raw.includes('tomate') && !raw.includes('sauce')) {
+        const g = unit === 'g' ? qty : qty * 120;
+        return make('tomates', 'Tomates fraîches', 'produce', g, 'g', total => `~${Math.max(1, Math.round(total / 120))} tomates`);
+      }
+      if (raw.includes('carottes') && !raw.includes('surgel')) return make('carottes', 'Carottes', 'produce', qty, 'g');
+      if (raw.includes('pomme ou banane') || raw.includes('banane')) return make('fruits', 'Bananes / Pommes', 'produce', qty, 'pièces');
+
+      // Surgelés
+      if (raw.includes('haricots verts') || (raw.includes('brocolis') && !raw.includes('carottes'))) return make('surg-verts', 'Brocolis / Haricots verts surgelés', 'frozen', qty, 'g');
+      if (raw.includes('poivrons surgelés')) return make('surg-poivrons', 'Poivrons surgelés', 'frozen', qty, 'g');
+      if (raw.includes('épinards surgelés')) return make('surg-epinards', 'Épinards surgelés', 'frozen', qty, 'g');
+      if (raw.includes('petits pois') || raw.includes('brocolis & carottes') || raw.includes('légumes surgelés')) return make('surg-melange', 'Poêlée légumes surgelés (brocolis/carottes/pois)', 'frozen', qty, 'g');
+      if (raw.includes('chou-fleur')) return make('surg-choufleur', 'Chou-fleur surgelé', 'frozen', qty, 'g');
+
+      // Frais & Protéines
+      if (raw.includes('poulet')) return make('poulet', 'Poulet (filets / aiguillettes)', 'fresh', qty, 'g');
+      if (raw.includes('dinde') && !raw.includes('jambon')) {
+        const g = unit === 'g' ? qty : qty * 40;
+        return make('dinde', 'Dinde (escalopes / blancs)', 'fresh', g, 'g');
+      }
+      if (raw.includes('jambon')) {
+        const g = unit === 'g' ? qty : qty * 40;
+        return make('jambon', 'Jambon blanc / blancs de dinde', 'fresh', g, 'g');
+      }
+      if (raw.includes('steak haché')) return make('steak', 'Steaks hachés (5–10 % MG)', 'fresh', qty, 'g', total => `~${Math.ceil(total / 120)} steaks`);
+      if (raw.includes('tofu')) return make('tofu', 'Tofu nature', 'fresh', qty, 'g');
+      if (raw.includes('œuf')) return make('oeufs', 'Œufs', 'fresh', qty, 'pièces');
+      if (raw.includes('crème fraîche') || raw.includes('crème légère')) {
+        const g = unit === 'g' ? qty : qty * 15;
+        return make('creme', 'Crème fraîche légère', 'fresh', g, 'g');
+      }
+      if (raw.includes('mozzarella') && !raw.includes('fromage râpé') && !raw.includes('feta')) return make('mozza', 'Mozzarella', 'fresh', qty, 'g');
+      if (raw.includes('feta')) return make('feta', 'Feta / Mozzarella', 'fresh', qty, 'g');
+      if (raw.includes('fromage râpé')) return make('fromage-rape', 'Fromage râpé', 'fresh', qty, 'g');
+
+      // Épicerie & Conserves
+      if (raw.includes('pâtes')) {
+        const g = raw.includes('refroidies') ? Math.round(qty * 0.42) : qty;
+        return make('pates', 'Pâtes', 'grocery', g, 'g');
+      }
+      if (raw.includes('riz')) return make('riz', 'Riz', 'grocery', qty, 'g');
+      if (raw.includes('nouilles')) return make('nouilles', 'Nouilles (blé / riz)', 'grocery', qty, 'g');
+      if (raw.includes('semoule')) return make('semoule', 'Semoule / couscous', 'grocery', qty, 'g');
+      if (raw.includes('quinoa')) return make('quinoa', 'Quinoa', 'grocery', qty, 'g');
+      if (raw.includes('wrap') || raw.includes('tortilla')) return make('wraps', 'Wraps / tortillas', 'grocery', qty, 'pièces');
+      if (raw.includes('pain complet')) {
+        const tr = unit === 'g' ? Math.round(qty / 35) : qty;
+        return make('pain', 'Pain complet', 'grocery', tr, 'tranches');
+      }
+      if (raw.includes('flocons d\'avoine')) return make('avoine', 'Flocons d\'avoine', 'grocery', qty, 'g');
+      if (raw.includes('thon')) return make('thon', 'Thon au naturel (en boîte)', 'grocery', qty, 'g', total => `~${Math.ceil(total / 120)} boîte${Math.ceil(total / 120) > 1 ? 's' : ''}`);
+      if (raw.includes('haricots rouges')) return make('haricots-rouges', 'Haricots rouges (en boîte)', 'grocery', qty, 'g');
+      if (raw.includes('pois chiches')) return make('pois-chiches', 'Pois chiches (en boîte)', 'grocery', qty, 'g');
+      if (raw.includes('lentilles')) return make('lentilles', 'Lentilles (en boîte)', 'grocery', qty, 'g');
+      if (raw.includes('maïs')) return make('mais', 'Maïs (en boîte)', 'grocery', qty, 'g');
+      if (raw.includes('ratatouille')) return make('ratatouille', 'Ratatouille (bocal / surgelée)', 'grocery', qty, 'g');
+      if (raw.includes('sauce tomate')) {
+        const g = unit === 'g' ? qty : qty * 20;
+        return make('sauce-tomate', 'Sauce tomate nature', 'grocery', g, 'g');
+      }
+      if (raw.includes('compote')) return make('compotes', 'Compotes sans sucre ajouté', 'grocery', qty, 'pots');
+      if (raw.includes('chocolat noir')) return make('chocolat', 'Chocolat noir 70 %', 'grocery', qty, 'carrés');
+      if (raw.includes('beurre de cacahuète')) return make('pb', 'Beurre de cacahuète', 'grocery', qty, 'g');
+
+      // Condiments & Placard
+      if (raw.includes('sauce soja') || raw.includes('teriyaki')) return make('soja', 'Sauce soja / teriyaki & sriracha', 'pantry', 0, '');
+      if (raw.includes('pesto')) return make('pesto', 'Pesto', 'pantry', 0, '');
+      if (raw.includes('huile d\'olive')) return make('huile', 'Huile d\'olive & épices (paprika, curry, herbes)', 'pantry', 0, '');
+      if (raw.includes('ketchup') || raw.includes('sauce burger') || raw.includes('moutarde')) return make('sauces', 'Ketchup / BBQ / Moutarde / Mayo', 'pantry', 0, '');
+
+      return make('other-' + raw.slice(0, 12), ing.name, 'grocery', qty, unit);
+    }
+
+    function formatAggregatedQty(item) {
+      if (!item.qty || item.qty <= 0) return '';
+      if (item.unit === 'g') {
+        const main = item.qty >= 1000
+          ? `${String(Math.round((item.qty / 1000) * 100) / 100).replace('.', ',')} kg`
+          : `${Math.round(item.qty)} g`;
+        const hint = item.hintFn ? ` (${item.hintFn(item.qty)})` : '';
+        return main + hint;
+      }
+      const q = Number.isInteger(item.qty) ? item.qty : Math.round(item.qty * 10) / 10;
+      const u = item.unit === 'pièces' ? (q > 1 ? 'pièces' : 'pièce') : item.unit;
+      return `${q}${u ? ' ' + u : ''}`;
+    }
+
+    function buildAggregatedShoppingList(meals) {
+      const map = {};
+      const addNorm = (norm) => {
+        if (!norm) return;
+        if (!map[norm.key]) {
+          map[norm.key] = { ...norm };
+        } else {
+          map[norm.key].qty += norm.qty;
+        }
+      };
+
+      // 1. Include petit-déj for each day in the selected range
+      const startIso = state.shopStartDate || TODAY_ISO;
+      for (let i = 0; i < state.shopRangeDays; i++) {
+        const day = getDayData(addDays(startIso, i));
+        const pdj = RECIPES[day.pdj];
+        if (pdj) {
+          pdj.ingredients.forEach(ing => addNorm(normalizeIngredient(ing, 1)));
+        }
+      }
+
+      // 2. Include all cooked midi + soir meals in the range (with ×2 already applied)
+      meals.forEach(m => {
+        m.recipe.ingredients.forEach(ing => addNorm(normalizeIngredient(ing, m.mult)));
+      });
+
+      // Group by aisle order
+      return AISLE_ORDER.map(aisle => {
+        const items = Object.values(map)
+          .filter(it => it.aisle === aisle.id)
+          .sort((a, b) => a.label.localeCompare(b.label, 'fr'));
+        return { ...aisle, items };
+      }).filter(group => group.items.length > 0);
+    }
+
     function renderCoursesView() {
       const meals = buildMealsForShopRange();
       const startIso = state.shopStartDate || TODAY_ISO;
       const endIso = addDays(startIso, state.shopRangeDays - 1);
+      const isAisles = state.shopViewMode === 'aisles';
+      const aisleGroups = isAisles ? buildAggregatedShoppingList(meals) : [];
 
-      // Count checked meals & items
-      let totalItems = ESSENTIALS_LIST.length + state.customGroceries.length;
-      let checkedItems = ESSENTIALS_LIST.filter(e => state.shopChecked[e.id]).length + state.customGroceries.filter(c => c.checked).length;
+      let totalItems = state.customGroceries.length;
+      let checkedItems = state.customGroceries.filter(c => c.checked).length;
 
-      meals.forEach(m => {
-        m.recipe.ingredients.forEach((_, idx) => {
-          totalItems++;
-          if (state.shopChecked[`${m.key}_${idx}`]) checkedItems++;
+      if (isAisles) {
+        aisleGroups.forEach(g => {
+          g.items.forEach(it => {
+            totalItems++;
+            if (state.shopLinearChecked[it.key]) checkedItems++;
+          });
         });
-      });
+      } else {
+        totalItems += ESSENTIALS_LIST.length;
+        checkedItems += ESSENTIALS_LIST.filter(e => state.shopChecked[e.id]).length;
+        meals.forEach(m => {
+          m.recipe.ingredients.forEach((_, idx) => {
+            totalItems++;
+            if (state.shopChecked[`${m.key}_${idx}`]) checkedItems++;
+          });
+        });
+      }
 
       const pct = totalItems ? Math.round((checkedItems / totalItems) * 100) : 0;
 
-      const mealsHtml = meals.map(m => {
-        const ingKeys = m.recipe.ingredients.map((_, idx) => `${m.key}_${idx}`);
-        const allMealChecked = ingKeys.every(k => !!state.shopChecked[k]);
-        const someCount = ingKeys.filter(k => !!state.shopChecked[k]).length;
-
-        return `
-          <div class="bg-white rounded-3xl p-4 border ${allMealChecked ? 'border-emerald-300 bg-emerald-50/20' : 'border-black/5'} shadow-[0_1px_3px_rgba(0,0,0,0.03)] space-y-2.5">
-            <div class="flex items-center justify-between gap-2">
-              <button type="button" data-toggle-meal-group="${m.key}" data-ing-count="${m.recipe.ingredients.length}" class="toggle-meal-group flex items-center gap-2.5 text-left flex-1 min-w-0 cursor-pointer">
-                <span class="w-6 h-6 rounded-lg border-2 flex items-center justify-center shrink-0 ${allMealChecked ? 'bg-emerald-600 border-emerald-600 text-white' : 'border-gray-300 text-transparent'}">
-                  <i data-lucide="check" class="w-3.5 h-3.5"></i>
-                </span>
-                <div class="min-w-0">
-                  <div class="flex items-center gap-1.5">
-                    <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">${m.slotLabel}</span>
-                    ${m.mult === 2 ? `<span class="px-1.5 py-0.5 rounded-full bg-amber-100 text-amber-800 text-[10px] font-bold">×2 Tupp</span>` : ''}
-                  </div>
-                  <h3 class="text-sm font-bold truncate ${allMealChecked ? 'line-through text-gray-400' : 'text-gray-900'}">${m.recipe.emoji} ${m.recipe.title}</h3>
-                </div>
-              </button>
-              <span class="text-[11px] font-bold px-2 py-0.5 rounded-full ${allMealChecked ? 'bg-emerald-100 text-emerald-700' : 'bg-gray-100 text-gray-500'} shrink-0">${someCount}/${ingKeys.length}</span>
-            </div>
-
-            <div class="divide-y divide-gray-100 pl-1">
-              ${m.recipe.ingredients.map((ing, idx) => {
-                const k = `${m.key}_${idx}`;
-                const checked = !!state.shopChecked[k];
-                return `
-                  <button type="button" data-shop-key="${k}" class="shop-item-btn w-full flex items-center gap-3 py-2 text-left cursor-pointer">
-                    <span class="w-4 h-4 rounded border-2 flex items-center justify-center shrink-0 ${checked ? 'bg-emerald-600 border-emerald-600 text-white' : 'border-gray-300 text-transparent'}">
-                      <i data-lucide="check" class="w-3 h-3"></i>
-                    </span>
-                    <span class="text-xs sm:text-sm ${checked ? 'line-through text-gray-400' : 'text-gray-700'}">
-                      <strong class="${checked ? 'font-medium' : 'font-semibold text-gray-900'}">${formatQty(ing.qty, m.mult)}${ing.unit ? ' ' + ing.unit : ''}</strong> ${ing.name}
-                    </span>
-                  </button>
-                `;
-              }).join('')}
-            </div>
-          </div>
-        `;
-      }).join('');
-
-      // Essentials card (petit-déj & fruits)
-      const essAllChecked = ESSENTIALS_LIST.every(e => !!state.shopChecked[e.id]);
-      const essentialsHtml = `
-        <div class="bg-white rounded-3xl p-4 border ${essAllChecked ? 'border-emerald-300 bg-emerald-50/20' : 'border-black/5'} shadow-[0_1px_3px_rgba(0,0,0,0.03)] space-y-2.5">
-          <div class="flex items-center justify-between gap-2">
-            <button type="button" id="btn-toggle-essentials" class="flex items-center gap-2.5 text-left flex-1 cursor-pointer">
-              <span class="w-6 h-6 rounded-lg border-2 flex items-center justify-center shrink-0 ${essAllChecked ? 'bg-emerald-600 border-emerald-600 text-white' : 'border-gray-300 text-transparent'}">
-                <i data-lucide="check" class="w-3.5 h-3.5"></i>
-              </span>
-              <div>
-                <p class="text-[11px] font-bold uppercase tracking-wider text-sky-700">Basiques & Petit-déj</p>
-                <h3 class="text-sm font-bold ${essAllChecked ? 'line-through text-gray-400' : 'text-gray-900'}">🍳 Œufs, fruits & anti-craquage</h3>
-              </div>
-            </button>
-          </div>
-          <div class="divide-y divide-gray-100 pl-1">
-            ${ESSENTIALS_LIST.map(e => {
-              const checked = !!state.shopChecked[e.id];
-              return `
-                <button type="button" data-shop-key="${e.id}" class="shop-item-btn w-full flex items-center gap-3 py-2 text-left cursor-pointer">
-                  <span class="w-4 h-4 rounded border-2 flex items-center justify-center shrink-0 ${checked ? 'bg-emerald-600 border-emerald-600 text-white' : 'border-gray-300 text-transparent'}">
-                    <i data-lucide="check" class="w-3 h-3"></i>
-                  </span>
-                  <span class="text-xs sm:text-sm ${checked ? 'line-through text-gray-400' : 'text-gray-700 font-medium'}">${e.name}</span>
-                </button>
-              `;
-            }).join('')}
-          </div>
-        </div>
-      `;
-
-      // Custom items card
       const customHtml = state.customGroceries.length ? `
         <div class="bg-white rounded-3xl p-4 border border-black/5 shadow-[0_1px_3px_rgba(0,0,0,0.03)] space-y-2">
           <h3 class="text-xs font-bold uppercase tracking-wider text-gray-400">Ajouts perso</h3>
@@ -1282,13 +2435,134 @@
         </div>
       ` : '';
 
+      let mainListHtml = '';
+
+      if (isAisles) {
+        mainListHtml = aisleGroups.map(group => {
+          const doneInGroup = group.items.filter(it => !!state.shopLinearChecked[it.key]).length;
+          return `
+            <div class="bg-white rounded-3xl p-4 border border-black/5 shadow-[0_1px_3px_rgba(0,0,0,0.03)] space-y-2">
+              <div class="flex items-center justify-between px-0.5">
+                <h3 class="text-xs font-bold uppercase tracking-wider text-emerald-700">${group.label}</h3>
+                <span class="text-[11px] font-semibold text-gray-400">${doneInGroup}/${group.items.length}</span>
+              </div>
+              <div class="divide-y divide-gray-100">
+                ${group.items.map(it => {
+                  const checked = !!state.shopLinearChecked[it.key];
+                  const qtyStr = formatAggregatedQty(it);
+                  return `
+                    <button type="button" data-linear-key="${it.key}" class="linear-item-btn w-full flex items-center justify-between gap-3 py-2.5 text-left cursor-pointer">
+                      <div class="flex items-center gap-3 min-w-0">
+                        <span class="w-5 h-5 rounded-md border-2 flex items-center justify-center shrink-0 ${checked ? 'bg-emerald-600 border-emerald-600 text-white' : 'border-gray-300 text-transparent'}">
+                          <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                        </span>
+                        <span class="text-sm truncate ${checked ? 'line-through text-gray-400' : 'text-gray-800 font-medium'}">${it.label}</span>
+                      </div>
+                      ${qtyStr ? `<span class="shrink-0 text-xs font-bold px-2.5 py-0.5 rounded-full ${checked ? 'bg-gray-100 text-gray-400' : 'bg-emerald-50 text-emerald-800'}">${qtyStr}</span>` : ''}
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+          `;
+        }).join('');
+      } else {
+        const mealsHtml = meals.map(m => {
+          const ingKeys = m.recipe.ingredients.map((_, idx) => `${m.key}_${idx}`);
+          const allMealChecked = ingKeys.every(k => !!state.shopChecked[k]);
+          const someCount = ingKeys.filter(k => !!state.shopChecked[k]).length;
+
+          return `
+            <div class="bg-white rounded-3xl p-4 border ${allMealChecked ? 'border-emerald-300 bg-emerald-50/20' : 'border-black/5'} shadow-[0_1px_3px_rgba(0,0,0,0.03)] space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <button type="button" data-toggle-meal-group="${m.key}" data-ing-count="${m.recipe.ingredients.length}" class="toggle-meal-group flex items-center gap-2.5 text-left flex-1 min-w-0 cursor-pointer">
+                  <span class="w-6 h-6 rounded-lg border-2 flex items-center justify-center shrink-0 ${allMealChecked ? 'bg-emerald-600 border-emerald-600 text-white' : 'border-gray-300 text-transparent'}">
+                    <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                  </span>
+                  <div class="min-w-0">
+                    <div class="flex items-center gap-1.5">
+                      <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">${m.slotLabel}</span>
+                      ${m.mult === 2 ? `<span class="px-1.5 py-0.5 rounded-full bg-amber-100 text-amber-800 text-[10px] font-bold">×2 Tupp</span>` : ''}
+                    </div>
+                    <h3 class="text-sm font-bold truncate ${allMealChecked ? 'line-through text-gray-400' : 'text-gray-900'}">${m.recipe.emoji} ${m.recipe.title}</h3>
+                  </div>
+                </button>
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <button type="button" data-shop-swap-iso="${m.iso}" data-shop-swap-slot="${m.slot}" class="shop-swap-btn tap w-7 h-7 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-600 flex items-center justify-center cursor-pointer" aria-label="Changer ce repas">
+                    <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
+                  </button>
+                  <span class="text-[11px] font-bold px-2 py-0.5 rounded-full ${allMealChecked ? 'bg-emerald-100 text-emerald-700' : 'bg-gray-100 text-gray-500'}">${someCount}/${ingKeys.length}</span>
+                </div>
+              </div>
+
+              <div class="divide-y divide-gray-100 pl-1">
+                ${m.recipe.ingredients.map((ing, idx) => {
+                  const k = `${m.key}_${idx}`;
+                  const checked = !!state.shopChecked[k];
+                  return `
+                    <button type="button" data-shop-key="${k}" class="shop-item-btn w-full flex items-center gap-3 py-2 text-left cursor-pointer">
+                      <span class="w-4 h-4 rounded border-2 flex items-center justify-center shrink-0 ${checked ? 'bg-emerald-600 border-emerald-600 text-white' : 'border-gray-300 text-transparent'}">
+                        <i data-lucide="check" class="w-3 h-3"></i>
+                      </span>
+                      <span class="text-xs sm:text-sm ${checked ? 'line-through text-gray-400' : 'text-gray-700'}">
+                        <strong class="${checked ? 'font-medium' : 'font-semibold text-gray-900'}">${formatQty(ing.qty, m.mult)}${ing.unit ? ' ' + ing.unit : ''}</strong> ${ing.name}
+                      </span>
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        const essAllChecked = ESSENTIALS_LIST.every(e => !!state.shopChecked[e.id]);
+        const essentialsHtml = `
+          <div class="bg-white rounded-3xl p-4 border ${essAllChecked ? 'border-emerald-300 bg-emerald-50/20' : 'border-black/5'} shadow-[0_1px_3px_rgba(0,0,0,0.03)] space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <button type="button" id="btn-toggle-essentials" class="flex items-center gap-2.5 text-left flex-1 cursor-pointer">
+                <span class="w-6 h-6 rounded-lg border-2 flex items-center justify-center shrink-0 ${essAllChecked ? 'bg-emerald-600 border-emerald-600 text-white' : 'border-gray-300 text-transparent'}">
+                  <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                </span>
+                <div>
+                  <p class="text-[11px] font-bold uppercase tracking-wider text-sky-700">Basiques & Petit-déj</p>
+                  <h3 class="text-sm font-bold ${essAllChecked ? 'line-through text-gray-400' : 'text-gray-900'}">🍳 Œufs, fruits & anti-craquage</h3>
+                </div>
+              </button>
+            </div>
+            <div class="divide-y divide-gray-100 pl-1">
+              ${ESSENTIALS_LIST.map(e => {
+                const checked = !!state.shopChecked[e.id];
+                return `
+                  <button type="button" data-shop-key="${e.id}" class="shop-item-btn w-full flex items-center gap-3 py-2 text-left cursor-pointer">
+                    <span class="w-4 h-4 rounded border-2 flex items-center justify-center shrink-0 ${checked ? 'bg-emerald-600 border-emerald-600 text-white' : 'border-gray-300 text-transparent'}">
+                      <i data-lucide="check" class="w-3 h-3"></i>
+                    </span>
+                    <span class="text-xs sm:text-sm ${checked ? 'line-through text-gray-400' : 'text-gray-700 font-medium'}">${e.name}</span>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+        mainListHtml = mealsHtml + essentialsHtml;
+      }
+
       return `
-        <!-- Flexible Shopping Horizon Card -->
+        <!-- Mode Switch: Liste Rayons (linéaire) vs Par repas -->
+        <div class="grid grid-cols-2 p-1 rounded-2xl bg-gray-200/70">
+          <button type="button" data-shopmode="aisles" class="shop-mode-btn tap py-2 rounded-xl text-xs font-bold cursor-pointer ${isAisles ? 'bg-white text-gray-900 shadow-xs' : 'text-gray-600'}">
+            📋 Liste (Rayons)
+          </button>
+          <button type="button" data-shopmode="meals" class="shop-mode-btn tap py-2 rounded-xl text-xs font-bold cursor-pointer ${!isAisles ? 'bg-white text-gray-900 shadow-xs' : 'text-gray-600'}">
+            🍽️ Par repas
+          </button>
+        </div>
+
         <div class="bg-white rounded-3xl p-4 border border-black/5 shadow-[0_1px_3px_rgba(0,0,0,0.03)] space-y-3">
           <div class="flex items-center justify-between gap-2">
             <div>
-              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-600">E.Leclerc Rivetoile · Par repas</p>
-              <p class="text-sm font-bold text-gray-900 mt-0.5">Du ${formatShortDate(startIso)} au ${formatShortDate(endIso)}</p>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-600">E.Leclerc Rivetoile · ${isAisles ? 'Quantités additionnées' : 'Par repas'}</p>
+              <p class="text-sm font-bold text-gray-900 mt-0.5">Du ${formatShortDate(startIso)} au ${formatShortDate(endIso)} (${meals.length} repas + pt-déj)</p>
             </div>
             <button type="button" id="btn-reset-shop" class="tap px-3 py-1.5 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-700 text-xs font-semibold cursor-pointer">
               Tout décocher
@@ -1296,7 +2570,7 @@
           </div>
 
           <div class="space-y-1.5">
-            <p class="text-[11px] text-gray-500">Tu fais tes courses pour combien de jours à partir d'aujourd'hui ?</p>
+            <p class="text-[11px] text-gray-500">Courses pour combien de jours à partir d'aujourd'hui ?</p>
             <div class="grid grid-cols-4 gap-1.5">
               ${[2, 3, 5, 7].map(n => `
                 <button type="button" data-range="${n}" class="range-btn tap py-2 rounded-xl text-xs font-bold cursor-pointer ${state.shopRangeDays === n ? 'bg-gray-900 text-white' : 'bg-gray-100 text-gray-600'}">${n} jours</button>
@@ -1306,7 +2580,7 @@
 
           <div class="space-y-1">
             <div class="flex items-center justify-between text-xs">
-              <span class="font-semibold text-gray-600">${checkedItems} / ${totalItems} ingrédients cochés</span>
+              <span class="font-semibold text-gray-600">${checkedItems} / ${totalItems} articles cochés</span>
               <span class="font-bold text-emerald-600">${pct} %</span>
             </div>
             <div class="w-full h-2 rounded-full bg-gray-100 overflow-hidden">
@@ -1315,22 +2589,19 @@
           </div>
         </div>
 
-        <!-- Add custom item -->
         <form id="form-add-groc" class="flex gap-2">
           <input id="input-new-groc" type="text" placeholder="Ajouter un truc (sauce soja, épices...)" class="flex-1 px-4 py-2.5 rounded-2xl bg-white border border-gray-200 text-sm focus:outline-none focus:border-emerald-500" />
           <button type="submit" class="tap px-4 py-2.5 rounded-2xl bg-gray-900 text-white text-sm font-semibold cursor-pointer">+</button>
         </form>
 
-        <!-- Custom items + Meal-grouped Shopping List -->
         <div class="space-y-3">
           ${customHtml}
-          ${mealsHtml}
-          ${essentialsHtml}
+          ${mainListHtml}
         </div>
       `;
     }
 
-    // ==================== VIEW 4: SPORT ====================
+    // ==================== VIEW 4: SPORT (MA SÉANCE + CALENDRIER) ====================
     function formatTime(sec) {
       const m = Math.floor(sec / 60);
       const s = sec % 60;
@@ -1338,7 +2609,97 @@
     }
 
     function renderSportView() {
+      const isCal = state.sportViewMode === 'calendar';
       const phase = WORKOUTS[state.sportPhase];
+
+      const modeSwitchHtml = `
+        <div class="grid grid-cols-2 p-1 rounded-2xl bg-gray-200/70">
+          <button type="button" data-sportmode="session" class="sport-mode-btn tap py-2 rounded-xl text-xs font-bold cursor-pointer ${!isCal ? 'bg-white text-gray-900 shadow-xs' : 'text-gray-600'}">
+            🏋️ Ma séance
+          </button>
+          <button type="button" data-sportmode="calendar" class="sport-mode-btn tap py-2 rounded-xl text-xs font-bold cursor-pointer ${isCal ? 'bg-white text-gray-900 shadow-xs' : 'text-gray-600'}">
+            📅 Calendrier (${state.workoutHistory.length})
+          </button>
+        </div>
+      `;
+
+      if (isCal) {
+        const [cy, cm] = (state.sportCalMonth || TODAY_ISO.slice(0, 7)).split('-').map(Number);
+        const monthLabel = `${MONTH_FULL[cm - 1]} ${cy}`;
+        const firstDay = new Date(cy, cm - 1, 1);
+        const daysInMonth = new Date(cy, cm, 0).getDate();
+        const startOffset = (firstDay.getDay() + 6) % 7;
+
+        const historyMap = {};
+        state.workoutHistory.forEach(item => { historyMap[item.date] = item; });
+
+        const monthPrefix = `${cy}-${String(cm).padStart(2, '0')}`;
+        const countThisMonth = state.workoutHistory.filter(w => w.date.startsWith(monthPrefix)).length;
+
+        const cells = [];
+        for (let i = 0; i < startOffset; i++) cells.push('');
+        for (let d = 1; d <= daysInMonth; d++) {
+          const iso = `${monthPrefix}-${String(d).padStart(2, '0')}`;
+          const rec = historyMap[iso];
+          const isToday = iso === TODAY_ISO;
+          cells.push(`
+            <button type="button" data-toggle-workout-day="${iso}" class="toggle-wday tap h-10 rounded-xl flex flex-col items-center justify-center cursor-pointer ${rec ? 'bg-emerald-600 text-white font-bold shadow-xs' : (isToday ? 'bg-emerald-50 text-emerald-800 font-bold ring-1 ring-emerald-400' : 'hover:bg-gray-100 text-gray-700 font-medium')}">
+              <span class="text-xs leading-none">${d}</span>
+              ${rec ? `<span class="text-[9px] leading-none mt-0.5 opacity-90">${rec.phase === 'maison' ? '🏠' : '🏋️'}</span>` : ''}
+            </button>
+          `);
+        }
+
+        const sortedHistory = [...state.workoutHistory].sort((a, b) => b.date.localeCompare(a.date));
+        const listHtml = sortedHistory.length ? sortedHistory.map(w => `
+          <div class="flex items-center justify-between py-2.5 border-b border-gray-100 last:border-0">
+            <div class="flex items-center gap-2.5">
+              <span class="w-8 h-8 rounded-xl bg-emerald-50 flex items-center justify-center text-sm">${w.phase === 'maison' ? '🏠' : '🏋️'}</span>
+              <div>
+                <p class="text-sm font-bold text-gray-900 capitalize">${formatHumanDate(w.date)}</p>
+                <p class="text-[11px] text-gray-500">${w.phase === 'maison' ? 'Séance Maison (10–15 min)' : 'Séance Salle (Full Body)'}</p>
+              </div>
+            </div>
+            <button type="button" data-toggle-workout-day="${w.date}" class="toggle-wday text-xs text-gray-400 hover:text-rose-500 px-2 py-1 cursor-pointer">Retirer</button>
+          </div>
+        `).join('') : `<p class="text-center text-xs text-gray-400 py-4">Aucune séance enregistrée pour le moment. Valide une séance ou touche un jour du calendrier !</p>`;
+
+        return `
+          ${modeSwitchHtml}
+
+          <!-- Counters -->
+          <div class="grid grid-cols-2 gap-2.5">
+            <div class="bg-white rounded-3xl p-4 border border-black/5 text-center shadow-[0_1px_3px_rgba(58,35,43,0.03)]">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-gray-400">Total séances</p>
+              <p class="font-serif-clean text-3xl text-emerald-700 mt-1">${state.workoutHistory.length}</p>
+            </div>
+            <div class="bg-white rounded-3xl p-4 border border-black/5 text-center shadow-[0_1px_3px_rgba(58,35,43,0.03)]">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-gray-400">Ce mois-ci</p>
+              <p class="font-serif-clean text-3xl text-gray-900 mt-1">${countThisMonth}</p>
+            </div>
+          </div>
+
+          <!-- Workout Calendar Card -->
+          <div class="bg-white rounded-3xl p-4 border border-black/5 shadow-[0_1px_3px_rgba(58,35,43,0.03)] space-y-3">
+            <div class="flex items-center justify-between">
+              <button type="button" id="btn-sport-prev-month" class="tap w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center text-gray-700 cursor-pointer"><i data-lucide="chevron-left" class="w-4 h-4"></i></button>
+              <span class="text-sm font-bold text-gray-900">${monthLabel}</span>
+              <button type="button" id="btn-sport-next-month" class="tap w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center text-gray-700 cursor-pointer"><i data-lucide="chevron-right" class="w-4 h-4"></i></button>
+            </div>
+            <div class="grid grid-cols-7 text-center text-[10px] font-bold text-gray-400 uppercase">
+              <span>L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span><span>D</span>
+            </div>
+            <div class="grid grid-cols-7 gap-1">${cells.join('')}</div>
+            <p class="text-[11px] text-center text-gray-400">Touche un jour pour ajouter ou retirer une séance.</p>
+          </div>
+
+          <!-- History List -->
+          <div class="bg-white rounded-3xl p-4 border border-black/5 shadow-[0_1px_3px_rgba(58,35,43,0.03)] space-y-1">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-emerald-700 mb-1">Historique des séances</h3>
+            ${listHtml}
+          </div>
+        `;
+      }
 
       const exercisesHtml = phase.exercises.map(ex => {
         const checks = state.sportChecks[ex.id] || Array(ex.sets).fill(false);
@@ -1352,7 +2713,7 @@
         `).join('');
 
         return `
-          <div class="bg-white rounded-3xl p-4 border ${allDone ? 'border-emerald-300 bg-emerald-50/20' : 'border-black/5'} shadow-[0_1px_3px_rgba(0,0,0,0.03)] space-y-3">
+          <div class="bg-white rounded-3xl p-4 border ${allDone ? 'border-emerald-300 bg-emerald-50/20' : 'border-black/5'} shadow-[0_1px_3px_rgba(58,35,43,0.03)] space-y-3">
             <div class="flex items-start justify-between gap-2">
               <div>
                 <h3 class="text-sm font-bold text-gray-900">${ex.name}</h3>
@@ -1366,17 +2727,17 @@
       }).join('');
 
       return `
-        <!-- Phase Switch -->
-        <div class="grid grid-cols-2 p-1 rounded-2xl bg-gray-200/70">
-          <button type="button" data-phase="salle" class="phase-btn tap py-2 rounded-xl text-xs font-bold cursor-pointer ${state.sportPhase === 'salle' ? 'bg-white text-gray-900 shadow-xs' : 'text-gray-600'}">
+        ${modeSwitchHtml}
+
+        <div class="grid grid-cols-2 gap-2">
+          <button type="button" data-phase="salle" class="phase-btn tap py-2 rounded-2xl text-xs font-bold border cursor-pointer ${state.sportPhase === 'salle' ? 'bg-emerald-600 border-emerald-600 text-white shadow-xs' : 'bg-white border-gray-200 text-gray-600'}">
             🏋️ Salle (→ 15 fév.)
           </button>
-          <button type="button" data-phase="maison" class="phase-btn tap py-2 rounded-xl text-xs font-bold cursor-pointer ${state.sportPhase === 'maison' ? 'bg-white text-gray-900 shadow-xs' : 'text-gray-600'}">
+          <button type="button" data-phase="maison" class="phase-btn tap py-2 rounded-2xl text-xs font-bold border cursor-pointer ${state.sportPhase === 'maison' ? 'bg-emerald-600 border-emerald-600 text-white shadow-xs' : 'bg-white border-gray-200 text-gray-600'}">
             🏠 Maison · 10–15 min
           </button>
         </div>
 
-        <!-- Integrated Rest Timer -->
         <div class="bg-gray-900 text-white rounded-3xl p-4 shadow-md space-y-3">
           <div class="flex items-center justify-between">
             <div>
@@ -1387,7 +2748,7 @@
               <button type="button" id="btn-timer-mute" class="tap w-10 h-10 rounded-2xl bg-white/10 hover:bg-white/20 flex items-center justify-center cursor-pointer" aria-label="Son">
                 <i data-lucide="${timerMuted ? 'volume-x' : 'volume-2'}" class="w-4 h-4"></i>
               </button>
-              <button type="button" id="btn-timer-toggle" class="tap px-4 py-2.5 rounded-2xl ${timerRunning ? 'bg-amber-500 text-gray-950' : 'bg-emerald-500 text-gray-950'} text-xs font-bold cursor-pointer">
+              <button type="button" id="btn-timer-toggle" class="tap px-4 py-2.5 rounded-2xl ${timerRunning ? 'bg-amber-500 text-white' : 'bg-emerald-500 text-white'} text-xs font-bold cursor-pointer">
                 ${timerRunning ? 'Pause' : 'Démarrer'}
               </button>
               <button type="button" id="btn-timer-reset" class="tap w-10 h-10 rounded-2xl bg-white/10 hover:bg-white/20 flex items-center justify-center cursor-pointer" aria-label="Réinitialiser">
@@ -1397,26 +2758,22 @@
           </div>
           <div class="flex items-center gap-2">
             ${[45, 60, 90].map(sec => `
-              <button type="button" data-preset="${sec}" class="preset-btn tap flex-1 py-1.5 rounded-xl text-xs font-semibold cursor-pointer ${timerDuration === sec ? 'bg-white text-gray-900' : 'bg-white/10 text-gray-300'}">${formatTime(sec)}</button>
+              <button type="button" data-preset="${sec}" class="preset-btn tap flex-1 py-1.5 rounded-xl text-xs font-semibold cursor-pointer ${timerDuration === sec ? 'bg-white text-gray-900' : 'bg-white/10 text-white/80'}">${formatTime(sec)}</button>
             `).join('')}
           </div>
         </div>
 
-        <!-- Weekly Counter -->
         <div class="flex items-center justify-between px-1">
           <div>
-            <p class="text-xs font-bold text-gray-900">Séances cette semaine : ${state.sessionsThisWeek} / 3</p>
+            <p class="text-xs font-bold text-gray-900">Séances validées : ${state.workoutHistory.length}</p>
             <p class="text-[11px] text-gray-500">${phase.subtitle}</p>
           </div>
-          <span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold">Total : ${state.totalSessions}</span>
         </div>
 
-        <!-- Exercises -->
         <div class="space-y-3">${exercisesHtml}</div>
 
-        <!-- Finish Workout Button -->
         <button type="button" id="btn-finish-workout" class="tap w-full py-3.5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-sm cursor-pointer">
-          ✓ Valider ma séance et remettre les séries à zéro
+          ✓ Valider ma séance d'aujourd'hui
         </button>
       `;
     }
@@ -1456,11 +2813,12 @@
     }
 
     // ==================== MAIN RENDER & BINDING ====================
-    function render() {
+    function render(preserveSearchFocus = false) {
+      const totalRec = Object.keys(RECIPES).length;
       const titles = {
-        planning: ['Planning', 'Navigation semaine & mois · Zéro lait liquide'],
-        recettes: ['Recettes', '15 recettes rapides & budget Leclerc'],
-        courses: ['Courses', 'E.Leclerc Rivetoile · Classé par repas'],
+        planning: ['Planning', 'Rotation Semaine A / B · Zéro lait liquide'],
+        recettes: ['Recettes', `${totalRec} recettes rapides & budget Leclerc`],
+        courses: ['Courses', state.shopViewMode === 'aisles' ? 'E.Leclerc Rivetoile · Liste par rayons' : 'E.Leclerc Rivetoile · Classé par repas'],
         sport: ['Sport', state.sportPhase === 'maison' ? 'Maison 10–15 min · Tapis + 2×3 kg' : 'Salle (→ 15 fév.) · Full Body']
       };
       document.getElementById('header-title').textContent = titles[state.activeTab][0];
@@ -1480,10 +2838,10 @@
       else if (state.activeTab === 'sport') container.innerHTML = renderSportView();
 
       if (window.lucide) window.lucide.createIcons();
-      bindViewListeners();
+      bindViewListeners(preserveSearchFocus);
     }
 
-    function bindViewListeners() {
+    function bindViewListeners(preserveSearchFocus = false) {
       const container = document.getElementById('app-content');
 
       // Calendar navigation
@@ -1557,6 +2915,34 @@
         });
       }
 
+      // Water glass counter (0 -> 8 -> 0)
+      const waterBtn = container.querySelector('#btn-water-glass');
+      if (waterBtn) {
+        waterBtn.addEventListener('click', () => {
+          if (!state.habits[state.selectedDate]) state.habits[state.selectedDate] = {};
+          const cur = state.habits[state.selectedDate].waterCount || 0;
+          const next = cur >= 8 ? 0 : cur + 1;
+          state.habits[state.selectedDate].waterCount = next;
+          state.habits[state.selectedDate].water = next >= 8;
+          saveState();
+          if (next === 8) showToast('Objectif hydratation atteint (8/8 verres) ✨');
+          render();
+        });
+      }
+
+      // Mon ressenti listeners
+      container.querySelectorAll('.ci-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const field = btn.dataset.ciField;
+          const rawVal = btn.dataset.ciVal;
+          const val = field === 'energy' ? Number(rawVal) : rawVal;
+          if (!state.checkins[state.selectedDate]) state.checkins[state.selectedDate] = {};
+          state.checkins[state.selectedDate][field] = state.checkins[state.selectedDate][field] === val ? null : val;
+          saveState();
+          render();
+        });
+      });
+
       // Habits & meal check/swap/open
       container.querySelectorAll('.habit-btn').forEach(btn => {
         btn.addEventListener('click', () => {
@@ -1591,7 +2977,29 @@
         });
       });
 
-      // Recettes filters
+      // Recettes search, favorites & filters
+      const searchInput = container.querySelector('#recipe-search-input');
+      if (searchInput) {
+        if (preserveSearchFocus) {
+          searchInput.focus();
+          searchInput.setSelectionRange(searchInput.value.length, searchInput.value.length);
+        }
+        searchInput.addEventListener('input', (e) => {
+          state.recipeSearch = e.target.value;
+          saveState();
+          render(true);
+        });
+      }
+
+      const clearSearchBtn = container.querySelector('#btn-clear-search');
+      if (clearSearchBtn) {
+        clearSearchBtn.addEventListener('click', () => {
+          state.recipeSearch = '';
+          saveState();
+          render(true);
+        });
+      }
+
       container.querySelectorAll('.rf-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           state.recipeFilter = btn.dataset.rf;
@@ -1600,13 +3008,43 @@
         });
       });
 
-      // Courses par repas listeners
+      container.querySelectorAll('.fav-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          toggleFavorite(btn.dataset.favRecipe);
+          render();
+        });
+      });
+
+      // Courses listeners (Liste Rayons + Par repas)
+      container.querySelectorAll('.shop-mode-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.shopViewMode = btn.dataset.shopmode;
+          saveState();
+          render();
+        });
+      });
+
+      container.querySelectorAll('.linear-item-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const k = btn.dataset.linearKey;
+          state.shopLinearChecked[k] = !state.shopLinearChecked[k];
+          saveState();
+          render();
+        });
+      });
+
       container.querySelectorAll('.range-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           state.shopRangeDays = Number(btn.dataset.range);
           state.shopStartDate = TODAY_ISO;
           saveState();
           render();
+        });
+      });
+
+      container.querySelectorAll('.shop-swap-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          openSwapModal(btn.dataset.shopSwapIso, btn.dataset.shopSwapSlot);
         });
       });
 
@@ -1645,6 +3083,7 @@
       if (resetShopBtn) {
         resetShopBtn.addEventListener('click', () => {
           state.shopChecked = {};
+          state.shopLinearChecked = {};
           state.customGroceries.forEach(c => c.checked = false);
           saveState();
           showToast('Liste de courses réinitialisée !');
@@ -1686,6 +3125,53 @@
       });
 
       // Sport listeners
+      container.querySelectorAll('.sport-mode-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.sportViewMode = btn.dataset.sportmode;
+          saveState();
+          render();
+        });
+      });
+
+      const spPrev = container.querySelector('#btn-sport-prev-month');
+      if (spPrev) {
+        spPrev.addEventListener('click', () => {
+          const [y, m] = (state.sportCalMonth || TODAY_ISO.slice(0, 7)).split('-').map(Number);
+          const d = new Date(y, m - 2, 1);
+          state.sportCalMonth = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
+          saveState();
+          render();
+        });
+      }
+
+      const spNext = container.querySelector('#btn-sport-next-month');
+      if (spNext) {
+        spNext.addEventListener('click', () => {
+          const [y, m] = (state.sportCalMonth || TODAY_ISO.slice(0, 7)).split('-').map(Number);
+          const d = new Date(y, m, 1);
+          state.sportCalMonth = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
+          saveState();
+          render();
+        });
+      }
+
+      container.querySelectorAll('.toggle-wday').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const iso = btn.dataset.toggleWorkoutDay;
+          const idx = state.workoutHistory.findIndex(w => w.date === iso);
+          if (idx >= 0) {
+            state.workoutHistory.splice(idx, 1);
+            showToast('Séance retirée du calendrier');
+          } else {
+            state.workoutHistory.push({ date: iso, phase: state.sportPhase });
+            showToast(`Séance ajoutée le ${formatShortDate(iso)} 💪`);
+          }
+          state.totalSessions = state.workoutHistory.length;
+          saveState();
+          render();
+        });
+      });
+
       container.querySelectorAll('.phase-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           state.sportPhase = btn.dataset.phase;
@@ -1736,11 +3222,16 @@
         finishBtn.addEventListener('click', () => {
           const phase = WORKOUTS[state.sportPhase];
           phase.exercises.forEach(ex => { state.sportChecks[ex.id] = Array(ex.sets).fill(false); });
-          state.sessionsThisWeek = state.sessionsThisWeek >= 3 ? 1 : state.sessionsThisWeek + 1;
-          state.totalSessions++;
+          const existingIdx = state.workoutHistory.findIndex(w => w.date === TODAY_ISO);
+          if (existingIdx >= 0) {
+            state.workoutHistory[existingIdx].phase = state.sportPhase;
+          } else {
+            state.workoutHistory.push({ date: TODAY_ISO, phase: state.sportPhase });
+          }
+          state.totalSessions = state.workoutHistory.length;
           pauseTimer();
           saveState();
-          showToast(`Séance validée (${state.sessionsThisWeek}/3 cette semaine) 💪`);
+          showToast(`Bravo ! Séance enregistrée (${state.workoutHistory.length} au total) 💪`);
           render();
         });
       }
@@ -1758,6 +3249,7 @@
     });
 
     document.getElementById('btn-resto-badge').addEventListener('click', openRestoModal);
+    document.getElementById('btn-open-game').addEventListener('click', openFlappyGameModal);
     document.getElementById('modal-close').addEventListener('click', closeModal);
     document.getElementById('modal-backdrop').addEventListener('click', (e) => {
       if (e.target.id === 'modal-backdrop') closeModal();
